@@ -1,16 +1,16 @@
 # Contents
 Pistols:
-* [Tenderbox](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#tenderbox)
-* [Gub](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#gub)
+* [Tenderbox](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#tenderbox)
+* [Gub](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#gub)
 
 SMGs:
-* [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#bone-shredder)
-* [Orc](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#orc)
-* [Slagga](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#slagga)
-* [Tattler](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#tattler)
+* [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#bone-shredder)
+* [Orc](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#orc)
+* [Slagga](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#slagga)
+* [Tattler](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#tattler)
 
 Rifles:
-* [CHOPPER](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#chopper)
+* [CHOPPER](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#chopper)
 
 # Tenderbox
 Replaces: Tinderbox
