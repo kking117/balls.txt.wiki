@@ -47,7 +47,7 @@ Weapon Attributes:
 ```
 * Max Accuracy (PreAdd): -2
 * Accuracy Recovery (PreAdd): +2
-* Projectile Speed Multiplier (PreAdd): -0.2
+* Projectile Speed (PreAdd): -20%
 ```
 
 ## Maliwan Snipers
