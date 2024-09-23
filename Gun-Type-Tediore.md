@@ -31,4 +31,5 @@ Base Stats:
 * Clip Size: 2 -> 3
 * Reload Time: 3 -> 2.7
 * Elemental Effect Damage: 1 -> 1.2
+* Ammo Regen Rate: 0 -> 0.2
 ```
