@@ -16,6 +16,16 @@ Base Stats:
 * Elemental Effect Damage: 1 -> 1.2
 ```
 
+Zoom Attributes:
+```
+None
+```
+
+Weapon Attributes:
+```
+None
+```
+
 ## Torgue Rifles
 
 Base Stats:
@@ -26,12 +36,34 @@ Base Stats:
 * Elemental Effect Chance: 0.4 -> 0.5
 ```
 
+Zoom Attributes:
+```
+* Min Accuracy (Scale): -100%
+* Max Accuracy (Scale): -10%
+```
+
+Weapon Attributes:
+```
+* Min Accuracy (PreAdd): -1
+```
+
 ## Torgue Shotguns
 
 Base Stats:
 
 ```
 * Elemental Effect Damage: 1 -> 0.8
+```
+
+Zoom Attributes:
+```
+* Min Accuracy (Scale): -100%
+```
+
+Weapon Attributes:
+```
+* Min Accuracy (PreAdd): +2
+* Max Accuracy (PreAdd): +2
 ```
 
 ## Torgue Launchers
@@ -43,4 +75,16 @@ Base Stats
 * Reload Time: 7 -> 6.65
 * Shot Cost: 1 -> 2
 * Elemental Effect Damage: 1 -> 2.4
+* Ammo Regen Rate: 0 -> 0.2
+```
+
+Zoom Attributes:
+```
+* Min Accuracy (Scale): -100%
+* Max Accuracy (Scale): -20%
+```
+
+Weapon Attributes:
+```
+None
 ```
