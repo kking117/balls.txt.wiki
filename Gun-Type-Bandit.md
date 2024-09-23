@@ -117,7 +117,6 @@ None
 
 Weapon Attributes:
 ```
-Added/Changed:
 * Min Accuracy (PreAdd): +1
 * Max Accuracy (PreAdd): -1
 ```
