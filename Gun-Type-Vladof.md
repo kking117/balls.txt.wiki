@@ -10,6 +10,16 @@ Base Stats:
 * Elemental Effect Damage: 1 -> 0.8
 ```
 
+Zoom Attributes:
+```
+None
+```
+
+Weapon Attributes:
+```
+None
+```
+
 ## Vladof Rifles
 
 Base Stats:
@@ -19,6 +29,17 @@ Base Stats:
 * Elemental Effect Chance: 0.4 -> 0.5
 ```
 
+Zoom Attributes:
+```
+* Min Accuracy (Scale): -100%
+* Max Accuracy (Scale): -10%
+```
+
+Weapon Attributes:
+```
+* Min Accuracy (PreAdd): -1
+```
+
 ## Vladof Snipers
 
 Base Stats
@@ -26,16 +47,15 @@ Base Stats
 * Elemental Effect Damage: 1 -> 1.2
 ```
 
-Zoom Attributes
+Zoom Attributes:
 ```
-Added/Changed:
-* Spread (Scale): 0 -> -334%
+* Min Accuracy (Scale): -100%
+* Spread (Scale): -334%
+```
 
-Unchanged:
-* Min Accuracy(Scale): +100%
-
-Removed:
-* Spread (PreAdd): -0.7
+Weapon Attributes:
+```
+* Critical Hit Damage (Scale): +100%
 ```
 
 ## Vladof Launchers
@@ -46,4 +66,15 @@ Base Stats
 * Clip Size: 4 -> 5
 * Reload Time: 4.8 -> 4.56
 * Elemental Effect Damage: 1 -> 1.2
+```
+
+Zoom Attributes:
+```
+* Min Accuracy (Scale): -100%
+* Max Accuracy (Scale): -20%
+```
+
+Weapon Attributes:
+```
+None
 ```
