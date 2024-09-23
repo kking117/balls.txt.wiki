@@ -1,6 +1,8 @@
 # Mechanical Notes
 
-In vanilla, starting from TVHM, elements would deal an extra x1.5 against their effective match up. Example: Fire would deal x1.5 in NVHM and then x1.75 in TVHM+. This has been removed the multipliers here are what you get.
+In vanilla, starting from TVHM, elements would deal an extra x1.5 against their effective match up, this has been removed.
+
+Example: Fire deals x1.5 in NVHM and x1.75 in TVHM+ respectively.
 
 # Non-Elemental
 
@@ -40,6 +42,7 @@ Corrosion Attributes:
 
 Additional Notes:
 * Corrosion deals x0.75 the listed amount, since it's the longest DoT.
+* Corrosion can stack, which means its attributes can as well.
 
 # Shock
 
