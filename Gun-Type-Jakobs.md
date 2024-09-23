@@ -69,6 +69,7 @@ Weapon Attributes:
 * Max Accuracy (PreAdd): +2
 * Accuracy Recovery (PreAdd): +2
 * Critical Hit Damage (PreAdd): +50%
+* Critical Hit Damage (Scale): +100%
 ```
 
 ## Jakobs Shotguns
