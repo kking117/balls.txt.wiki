@@ -36,7 +36,6 @@ Weapon Attributes:
 ```
 * Max Accuracy (PreAdd): -2
 * Accuracy Recovery (PreAdd): -2
-
 ```
 
 ## Tediore Shotguns
