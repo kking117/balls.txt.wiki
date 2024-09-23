@@ -18,6 +18,11 @@ Base Stats:
 * Elemental Effect Damage: 1 -> 0.8
 ```
 
+Zoom Attributes:
+```
+None
+```
+
 Weapon Attributes:
 ```
 * Min Accuracy (PreAdd): +2 
@@ -32,6 +37,11 @@ Base Stats:
 ```
 * Damage: 0.93 -> 1.023
 * Elemental Effect Damage: 1 -> 0.8
+```
+
+Zoom Attributes:
+```
+None
 ```
 
 Weapon Attributes:
@@ -53,6 +63,11 @@ Base Stats:
 * Elemental Effect Chance: 0.4 -> 0.5
 ```
 
+Zoom Attributes:
+```
+None
+```
+
 Weapon Attributes:
 ```
 * Min Accuracy (PreAdd): +2
@@ -68,6 +83,11 @@ Base Stats:
 * Damage: 1 -> 0.9
 * Reload Time: 4.1 -> 3.6
 * Elemental Effect Damage: 1 -> 0.8
+```
+
+Zoom Attributes:
+```
+None
 ```
 
 Weapon Attributes:
@@ -88,6 +108,11 @@ Base Stats:
 * Shot Cost: 1 -> 2
 * Elemental Effect Damage: 1 -> 1.2
 * Ammo Regen Rate: 0 -> 0.2
+```
+
+Zoom Attributes:
+```
+None
 ```
 
 Weapon Attributes:
