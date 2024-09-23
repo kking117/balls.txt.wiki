@@ -6,6 +6,7 @@ Notable changes include:
 * Guns can fire twice randomly or get increased projectile counts.
 * Worse Min Accuracy but better Max Accuracy, to support a close range spray and pray style.
 * Damage increases.
+* Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
 
 ## Bandit Pistols
 
