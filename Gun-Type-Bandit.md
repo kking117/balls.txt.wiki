@@ -3,10 +3,10 @@
 Bandit Guns have had their gimmick expanded since it currently is lacking.
 
 Notable changes include:
+* Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
 * Guns can fire twice randomly or instead get increased projectile counts.
 * Worse Min Accuracy but better Max Accuracy, to support a close range spray and pray style.
 * Damage increases.
-* Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
 
 ## Bandit Pistols
 
@@ -21,10 +21,10 @@ Base Stats:
 Weapon Attributes:
 ```
 Added/Changed:
-* Min Accuracy (PreAdd): 0 -> 2 
-* Max Accuracy (PreAdd): 0 -> -2
-* Bullet Ricochets (PreAdd): 0 -> 3
-* Extra Shot Chance (PreAdd): 0 -> 0.25
+* Min Accuracy (PreAdd): +2 
+* Max Accuracy (PreAdd): -2
+* Bullet Ricochets (PreAdd): +3
+* Extra Shot Chance (PreAdd): +0.25
 ```
 
 ## Bandit SMGs
@@ -38,10 +38,11 @@ Base Stats:
 Weapon Attributes:
 ```
 Added/Changed:
-* Min Accuracy (PreAdd): 0 -> 3
-* Max Accuracy (PreAdd): -2 -> -5
-* Bullet Ricochets (PreAdd): 0 -> 3
-* Extra Shot Chance (PreAdd): 0 -> 0.25
+* Min Accuracy (PreAdd): +3
+* Max Accuracy (PreAdd): -5
+* Accuracy Recovery (PreAdd): +2
+* Bullet Ricochets (PreAdd): +3
+* Extra Shot Chance (PreAdd): +0.25
 ```
 
 ## Bandit Rifles
@@ -57,10 +58,10 @@ Base Stats:
 Weapon Attributes:
 ```
 Added/Changed:
-* Min Accuracy (PreAdd): 0 -> 2
-* Max Accuracy (PreAdd): 0 -> -2
-* Bullet Ricochets (PreAdd): 0 -> 3
-* Extra Shot Chance (PreAdd): 0 -> 0.25
+* Min Accuracy (PreAdd): +2
+* Max Accuracy (PreAdd): -2
+* Bullet Ricochets (PreAdd): +3
+* Extra Shot Chance (PreAdd): +0.25
 ```
 
 ## Bandit Shotguns
@@ -75,11 +76,10 @@ Base Stats:
 Weapon Attributes:
 ```
 Added/Changed:
-* Min Accuracy (PreAdd): 2 -> 4
-* Max Accuracy (PreAdd): 2 -> 0
-* Bullet Ricochets (PreAdd): 0 -> 3
-* Projectile Count (PostAdd): 0 -> 1
-* Projectile Count (Scale): 0 -> 0.25
+* Min Accuracy (PreAdd): +4
+* Bullet Ricochets (PreAdd): +1
+* Projectile Count (PostAdd): +1
+* Projectile Count (Scale): +0.25
 ```
 
 ## Bandit Launchers
@@ -87,15 +87,16 @@ Added/Changed:
 Base Stats:
 ```
 * Damage: 12 -> 9
-* Reload Time: 8 -> 7.6
 * Clip Size: 5 -> 10
+* Reload Time: 8 -> 7.6
 * Shot Cost: 1 -> 2
 * Elemental Effect Damage: 1 -> 1.2
+* Ammo Regen Rate: 0 -> 0.2
 ```
 
 Weapon Attributes:
 ```
 Added/Changed:
-* Min Accuracy (PreAdd): 0 -> 1
-* Max Accuracy (PreAdd): 0 -> -1
+* Min Accuracy (PreAdd): +1
+* Max Accuracy (PreAdd): -1
 ```
