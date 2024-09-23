@@ -2,6 +2,10 @@
 
 Many drop rates and loot pools have been modified to both streamline the game and reward the player for progressing or deliberately seeking out loot. The odds used in the unmodded game seem purposely low for player retention and shock value, which while this was a good idea at the time, it has become an increasingly poor choice and only serves to disrespect the player's time.
 
+Generally the progression for good loot looks something like this:
+* NVHM to Early UVHM = Chests
+* TVHM+ = Killing Badasses and Dedicated Drops
+
 # Dedicated Drop Rates
 
 Dedicated drops are more likely at certain levels:
@@ -29,6 +33,19 @@ Additionally many dedicated loot pools have been de-bloated and separated. Befor
 Lastly Raid Bosses will drop all of their dedicated loot every time, even in NVHM.
 
 > All of this was done to keep the player weak early on but allow them to get unique gear more reliably when it's needed.
+
+# World Drops
+
+All unique gear has been added to the World Drop Pool with a few exceptions, those being:
+```
+Action Plan
+Gearbox Sniper Rifle
+Gearbox SMG
+Gearbox Rifle
+Vault Hunter Relic
+```
+
+> Makes World Drops more exciting and allows players to try out loot they wouldn't normally go out of their way for.
 
 # Chest Loot
 
@@ -65,7 +82,7 @@ Additionally, Badass, Boss and Raid Boss drop pools typically drop a few items f
 
 # Vendors
 
-Vendors can never sell Legendary gear, vendors now play a critical role in supplying the player with lower quality gear that may be useful in the moment. Part of this change means that the quality of items sold by Vendors goes up as the player progresses.
+Vendors can never world drop, vendors now play a critical role in supplying the player with lower quality gear that may be useful in the moment. Part of this change means that the quality of items sold by Vendors goes up as the player progresses.
 
 White items stop being sold at level 40, while Greens stop being sold at level 61. Blues and Purples will be of equal chance at level 78 and then anything further will be in Purple's favor. Item of the day is always at least 1 quality higher than the worst it can roll, this also means it can sell E-Tech if it rolls higher than Purple.
 
