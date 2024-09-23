@@ -78,4 +78,4 @@ Slagged Attributes:
 
 Additional Notes:
 * Slag lasts 12 seconds instead of 8.
-* Slag does not cause further increased damage nor does it have an increased duration in UVHM.
+* Slag does not gain any extra benefit in UVHM, to be consistent with other elemental changes.
