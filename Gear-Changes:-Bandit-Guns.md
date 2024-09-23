@@ -23,7 +23,7 @@ Class: Pistol
 
 **Firing Mode:**
 * Fires piercing, short-lived balls of plasma that slow down.
-* Bullets explode up to 7 times for 100% Grenade Splash damage.
+* Bullet explodes 7 times over its lifetime for 100% Grenade Splash damage.
 
 **Part Notes:**
 * Cannot spawn with a sight.
