@@ -27,8 +27,9 @@ Zoom Attributes:
 ## Dahl SMGs
 
 Base Stats:
-
+```
 * Elemental Effect Damage: 1 -> 0.8
+```
 
 Zoom Attributes:
 ```
