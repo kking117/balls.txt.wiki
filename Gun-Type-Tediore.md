@@ -9,6 +9,16 @@ Base Stats:
 * Elemental Effect Damage: 1 -> 0.8
 ```
 
+Zoom Attributes:
+```
+None
+```
+
+Weapon Attributes:
+```
+None
+```
+
 ## Tediore SMGs
 
 Base Stats:
@@ -16,11 +26,35 @@ Base Stats:
 * Elemental Effect Damage: 1 -> 0.8
 ```
 
+Zoom Attributes:
+```
+* Min Accuracy (Scale): -100%
+* Max Accuracy (Scale): -15%
+```
+
+Weapon Attributes:
+```
+* Max Accuracy (PreAdd): -2
+* Accuracy Recovery (PreAdd): -2
+
+```
+
 ## Tediore Shotguns
 
 Base Stats:
 ```
 * Elemental Effect Damage: 1 -> 0.8
+```
+
+Zoom Attributes:
+```
+* Min Accuracy (Scale): -100%
+```
+
+Weapon Attributes:
+```
+* Min Accuracy (PreAdd): +2
+* Max Accuracy (PreAdd): +2
 ```
 
 ## Tediore Launchers
@@ -32,4 +66,15 @@ Base Stats:
 * Reload Time: 3 -> 2.7
 * Elemental Effect Damage: 1 -> 1.2
 * Ammo Regen Rate: 0 -> 0.2
+```
+
+Zoom Attributes:
+```
+* Min Accuracy (Scale): -100%
+* Max Accuracy (Scale): -20%
+```
+
+Weapon Attributes:
+```
+None
 ```
