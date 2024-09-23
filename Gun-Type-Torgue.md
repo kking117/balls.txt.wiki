@@ -26,6 +26,14 @@ Base Stats:
 * Elemental Effect Chance: 0.4 -> 0.5
 ```
 
+## Torgue Shotguns
+
+Base Stats:
+
+```
+* Elemental Effect Damage: 1 -> 0.8
+```
+
 ## Torgue Launchers
 
 Base Stats
