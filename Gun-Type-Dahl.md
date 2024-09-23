@@ -17,11 +17,15 @@ Base Stats:
 ```
 
 Zoom Attributes:
-
 ```
-* Burst Count (PreAdd): 1 -> 3
-* Weapon Damage (Scale): 0 -> +20%
-* Fire Rate (Scale): 0 -> +100%
+* Burst Count (PreAdd): +3
+* Weapon Damage (Scale): +20%
+* Fire Rate (Scale): +100%
+```
+
+Weapon Attributes:
+```
+None
 ```
 
 ## Dahl SMGs
@@ -33,17 +37,18 @@ Base Stats:
 
 Zoom Attributes:
 ```
-Added/Changed:
-* Burst Count (PreAdd): 3 -> 5
-* Weapon Damage (Scale): 0 -> +20%
-* Fire Rate (Scale): 0 -> +100%
-
-Unchanged:
+* Burst Count (PreAdd): +5
+* Weapon Damage (Scale): +20%
+* Fire Rate (Scale): +100%
 * Spread (PreAdd): -0.5
-* Recoil (PreAdd): 2
+* Recoil (PreAdd): +2
+```
 
-Removed:
-* Fire Rate (PreAdd): -0.07 -> 0
+Weapon Attributes:
+```
+* Min Accuracy (PreAdd): +2
+* Max Accuracy (PreAdd): -4
+* Accuracy Recovery (PreAdd): +2
 ```
 
 ## Dahl Rifles
@@ -57,17 +62,17 @@ Base Stats
 
 Zoom Attributes
 ```
-Added/Changed:
-* Burst Count (PreAdd): 3 -> 5
-* Weapon Damage (Scale): 0 -> +20%
-* Fire Rate (Scale): 0 -> +100%
-
-Unchanged:
+* Burst Count (PreAdd): +5
+* Weapon Damage (Scale): +20%
+* Fire Rate (Scale): +100%
 * Spread (PreAdd): -0.5
 * Recoil (PreAdd): 3
+```
 
-Removed:
-* Fire Rate (PreAdd): -0.08 -> 0
+Weapon Attributes:
+```
+* Min Accuracy (PreAdd): -1
+* Max Accuracy (PreAdd): -2
 ```
 
 ## Dahl Snipers
@@ -79,15 +84,14 @@ Base Stats
 
 Zoom Attributes
 ```
-Added/Changed:
-* Burst Count (PreAdd): 2 -> 1
-* Weapon Damage (Scale): 0 -> +20%
-* Fire Rate (Scale): 0 -> +100%
-* Spread (Scale): 0 -> -500%
+* Burst Count (PreAdd): +1
+* Weapon Damage (Scale): +20%
+* Fire Rate (Scale): +100%
+* Spread (Scale): -500%
+* Recoil (PreAdd): +3
+```
 
-Unchanged:
-* Recoil (PreAdd): 3
-
-Removed:
-* Spread (PreAdd): -0.8
+Weapon Attributes:
+```
+* Critical Hit Damage (Scale): +100%
 ```
