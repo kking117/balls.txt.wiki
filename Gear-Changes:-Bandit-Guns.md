@@ -1,22 +1,25 @@
 # Contents
 Pistols:
-* [Tenderbox](https://github.com/kking117/balls.txt/wiki/Manufacturers/_edit#tenderbox-good-for-starting-fires)
-* [Gub](https://github.com/kking117/balls.txt/wiki/Manufacturers/_edit#gub-abt-natural)
+* [Tenderbox](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#tenderbox)
+* [Gub](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#gub)
 
 SMGs:
-* [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Manufacturers/_edit#bone-shredder-the-lead-wind-blows)
-* [Orc](https://github.com/kking117/balls.txt/wiki/Manufacturers/_edit#orc-have-i-achieved-worth-yet)
-* [Slagga](https://github.com/kking117/balls.txt/wiki/Manufacturers/_edit#slagga-blagaga)
-* [Tattler](https://github.com/kking117/balls.txt/wiki/Manufacturers/_edit#tattler-if-thoust-wouldst-snitchst-acquire-thine-stich)
+* [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#bone-shredder)
+* [Orc](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#orc)
+* [Slagga](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#slagga)
+* [Tattler](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#tattler)
 
-# Tenderbox (Good for starting fires.)
+Rifles:
+* [CHOPPER](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/_edit#chopper)
+
+# Tenderbox
 Replaces: Tinderbox
 
 Class: Pistol
 
 Dedicated Loot Sources:
 * Captain Flynt
-* Sparky Flynt.
+* Sparky Flynt
 
 ### Firing Mode:
 * Fires piercing, short-lived balls of plasma that slow down.
@@ -40,7 +43,7 @@ Recoil (Scale): -50%
 
 > The Tinderbox is very disappointing as a weapon, also it's lame that Flynt doesn't drop anything close to a flamethrower so we've fixed both.
 
-# Gub (Abt Natural)
+# Gub
 Replaces: Vanilla
 
 Class: Pistol
@@ -60,7 +63,7 @@ Recoil (Scale): +30%
 
 > Damage was slightly reduced, but we increased the base damage of Bandit Pistols so it evens out.
 
-# Bone Shredder (The Lead Wind Blows!)
+# Bone Shredder
 Replaces: Vanilla
 
 Class: SMG
@@ -85,7 +88,7 @@ Recoil (Scale): +75%
 
 > We have double anarchy at home.
 
-# Orc (Have I achieved worth yet?)
+# Orc
 Replaces: Vanilla
 
 Class: SMG
@@ -108,7 +111,7 @@ Burst Recoil (Scale): -15%
 
 > A +10% Damage and -20% Spread were coded on the barrel but it was marked for Dahl only, we've removed that check, it was likely there because the Devs used a Dahl Barrel as a base and forgot to remove it.
 
-# Slagga (blagaga)
+# Slagga
 Replaces: Vanilla
 
 Class: SMG
@@ -120,7 +123,7 @@ Dedicated Loot Sources:
 
 > Unchanged, and likely to stay that way.
 
-# Tattler (If thou'st would'st snitch'st, acquire thine stich!)
+# Tattler
 Replaces: Vanilla
 
 Class: SMG
@@ -134,3 +137,36 @@ Dedicated Loot Sources:
 * Master Gee The Invincible
 
 > Unchanged, may change in the future.
+
+# CHOPPER
+Replaces: Vanilla
+
+Class: Rifle
+
+Dedicated Loot Sources:
+* Dexiduous the Invincible
+* Pink Borok
+* Slagged Spore
+* Albino Skag
+* Two-Legged Drifter
+* Tailless Scaylion
+
+### Part Notes:
+* Uses a Blue Bandit Body.
+* Bladed
+
+### Barrel Attributes:
+```
+Damage (Scale): +10%
+Fire Rate (PreAdd): -0.08
+Clip Size (PreAdd): +1400
+Spread (Scale): +25%
+Spread (PreAdd): +5
+Max Accuracy (Scale): +50%
+Recoil (Scale): +50%
+Burst Count (PreAdd): +9999
+Shot Cost (PreAdd): +2
+Projectile Count (PreAdd): +2
+```
+
+> Mainly made the cost per shot match the amount of bullets fired.
