@@ -17,19 +17,19 @@ Replaces: Tinderbox
 
 Class: Pistol
 
-Dedicated Loot Sources:
+**Dedicated Loot Sources:**
 * Captain Flynt
 * Sparky Flynt
 
-### Firing Mode:
+**Firing Mode:**
 * Fires piercing, short-lived balls of plasma that slow down.
 * Bullets explode up to 7 times for 100% Grenade Splash damage.
 
-### Part Notes:
+**Part Notes:**
 * Cannot spawn with a sight.
 * Uses a Blue Bandit Body.
 
-### Barrel Attributes:
+**Barrel Attributes:**
 ```
 Elemental Effect Damage (Scale): +20%
 Fire Rate (Scale): -60%
@@ -48,10 +48,10 @@ Replaces: Vanilla
 
 Class: Pistol
 
-Dedicated Loot Sources:
+**Dedicated Loot Sources:**
 * Laney White
 
-### Barrel Attributes:
+**Barrel Attributes:**
 ```
 Damage (Scale): +80%
 Clip Size (PreAdd): +28
@@ -68,15 +68,15 @@ Replaces: Vanilla
 
 Class: SMG
 
-Dedicated Loot Sources:
+**Dedicated Loot Sources:**
 * Bone Head
 * Arguk the Butcher
 
-### Part Notes:
+**Part Notes:**
 * Uses a Blue Bandit Body.
 * Bladed
 
-### Barrel Attributes:
+**Barrel Attributes:**
 ```
 Damage (Scale): -42%
 Projectile Count (PreAdd): +3
@@ -93,14 +93,14 @@ Replaces: Vanilla
 
 Class: SMG
 
-Dedicated Loot Sources:
+**Dedicated Loot Sources:**
 * Warlord Slog
 
-### Part Notes:
+**Part Notes:**
 * Uses a Blue Bandit Body.
 * Bladed
 
-### Barrel Attributes:
+**Barrel Attributes:**
 ```
 Damage (Scale): +10%
 Spread (Scale): -45%
@@ -116,7 +116,7 @@ Replaces: Vanilla
 
 Class: SMG
 
-Dedicated Loot Sources:
+**Dedicated Loot Sources:**
 * Tector & Jimbo Hodunk
 * Mick Zaford
 * Sorcerer's Daughter
@@ -128,10 +128,10 @@ Replaces: Vanilla
 
 Class: SMG
 
-### Part Notes:
+**Part Notes:**
 * Bladed
 
-Dedicated Loot Sources:
+**Dedicated Loot Sources:**
 * Oasis Seraph Vendor
 * Hyperius The Invincible
 * Master Gee The Invincible
@@ -143,7 +143,7 @@ Replaces: Vanilla
 
 Class: Rifle
 
-Dedicated Loot Sources:
+**Dedicated Loot Sources:**
 * Dexiduous the Invincible
 * Pink Borok
 * Slagged Spore
@@ -151,11 +151,11 @@ Dedicated Loot Sources:
 * Two-Legged Drifter
 * Tailless Scaylion
 
-### Part Notes:
+**Part Notes:**
 * Uses a Blue Bandit Body.
 * Bladed
 
-### Barrel Attributes:
+**Barrel Attributes:**
 ```
 Damage (Scale): +10%
 Fire Rate (PreAdd): -0.08
