@@ -80,6 +80,7 @@ Base Stats
 * Shot Cost: 1 -> 2
 * Elemental Effect Damage: 1 -> 3
 * Elemental Effect Chance: 1 -> 1.25
+* Ammo Regen Rate: 0 -> 0.2
 ```
 
 Zoom Attributes:
