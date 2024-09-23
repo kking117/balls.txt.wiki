@@ -20,7 +20,6 @@ Base Stats:
 
 Weapon Attributes:
 ```
-Added/Changed:
 * Min Accuracy (PreAdd): +2 
 * Max Accuracy (PreAdd): -2
 * Bullet Ricochets (PreAdd): +3
@@ -37,7 +36,6 @@ Base Stats:
 
 Weapon Attributes:
 ```
-Added/Changed:
 * Min Accuracy (PreAdd): +3
 * Max Accuracy (PreAdd): -5
 * Accuracy Recovery (PreAdd): +2
@@ -57,7 +55,6 @@ Base Stats:
 
 Weapon Attributes:
 ```
-Added/Changed:
 * Min Accuracy (PreAdd): +2
 * Max Accuracy (PreAdd): -2
 * Bullet Ricochets (PreAdd): +3
@@ -75,7 +72,6 @@ Base Stats:
 
 Weapon Attributes:
 ```
-Added/Changed:
 * Min Accuracy (PreAdd): +4
 * Bullet Ricochets (PreAdd): +1
 * Projectile Count (PostAdd): +1
