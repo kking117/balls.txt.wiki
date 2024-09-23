@@ -1,13 +1,18 @@
+# Overview
+
+Many drop rates and loot pools have been modified to both streamline the game and reward the player for progressing or deliberately seeking out loot. The odds used in the unmodded game seem purposely low for player retention and shock value, which while this was a good idea at the time, it has become an increasingly poor choice and only serves to disrespect the player's time.
+
 # Dedicated Drop Rates
 
 Dedicated drops are more likely at certain levels:
 ```
-Vanilla = 10% - 30% (varied per item)
+Vanilla Legendary = 10%
+Vanilla Unique = 10% - 30%
 Base = 5%
-Level 30+ = 10%
-Level 50+ = 15%
-Level 61+ = 20%
-Level 72+ = 25%
+Level 31+ = 10%
+Level 51+ = 15%
+Level 62+ = 20%
+Level 73+ = 25%
 OP1 = 26%
 OP2 = 28%
 OP3 = 31%
@@ -28,32 +33,62 @@ Lastly Raid Bosses will drop all of their dedicated loot every time, even in NVH
 # Chest Loot
 
 In Borderlands 2 most loot chests can be separated into two categories: Common and Red
+
 The portable toilets you see in many bandit areas draw from the Common Chest pool, while the Red Car you see in some bandit areas draw from the Red Chest pool.
 
-These two pools have been modified to give better gear, here are their drop weights:
+These two pools have been modified to give better gear, here are their drop weights (also the unmodded red chest weights so I can shame them):
 ```
 Common Chest:
-White: 50 (Removed in TVHM+)
-Green: 50
-Blue: 25
-Purple: 12
-E-Tech: 0.5
-World Drop: 0.5
+White: 50 (36.23%) (Removed in TVHM+)
+Green: 50 (36.23%) (44.23%)
+Blue: 25 (18.12%) (22.12%)
+Purple: 12 (8.7%) (10.62%)
+E-Tech: 0.5 (0.36%) (0.44%)
+World Drop: 0.5 (0.36%) (0.44%)
 
 Red Chest:
-Green: 25 (Removed in TVHM+)
-Blue: 25
-Purple: 10
-E-Tech: 2.5
-World Drop: 0.5
+Green: 25 (39.68%) (Removed in TVHM+)
+Blue: 25 (39.68%) (65.79%)
+Purple: 10 (15.87%) (26.32%)
+E-Tech: 2.5  (3.97%) (6.58%)
+World Drop: 0.5 (0.79%) (1.32%)
+
+Red Chest in Vanilla:
+Green: 10 (86.88%)
+Blue: 1 (8.69%)
+Purple: 0.25 (2.17%)
+E-Tech: 0.25 (2.17%)
+World Drop: 0.01 (0.087%)
 ```
 
 Additionally, Badass, Boss and Raid Boss drop pools typically drop a few items from these pools, meaning their drops will improve slightly in TVHM+.
 
 # Vendors
 
-Vendors can never sell Legendary gear, vendors now play a critical role in supplying the player with lower quality gear that may be useful very shortly. Part of this change means that the quality of items sold by Vendors goes up as the player progresses.
+Vendors can never sell Legendary gear, vendors now play a critical role in supplying the player with lower quality gear that may be useful in the moment. Part of this change means that the quality of items sold by Vendors goes up as the player progresses.
 
-White items stop being sold at level 40, while Greens stop being sold at level 61. Blues and Purples will be of equal chance at level 78 and then anything further will be in Purple's favor. Item of the day is always at least 1 quality higher than worst quality it can roll, this also means it can sell E-Tech if it rolls higher than Purple.
+White items stop being sold at level 40, while Greens stop being sold at level 61. Blues and Purples will be of equal chance at level 78 and then anything further will be in Purple's favor. Item of the day is always at least 1 quality higher than the worst it can roll, this also means it can sell E-Tech if it rolls higher than Purple.
 
+# Torgue Vendor
 
+The Torgue vendor is special so it uses its own rules. All items sold are either Blue or Purple quality, additionally it also sells all Base Game and Campaign of Carnage uniques that are Torgue brand similar to how it sells the Pocket Rocket.
+
+The full list of uniques it can sell are:
+* Pocket Rocket
+* Evil Smasher
+* Boom Puppy
+* Landscaper
+* Creamer
+
+Lastly, item of the day costs 333 Torgue Tokens instead of 613 and the Deadly Bloom was added to the pool.
+
+# Seraph Vendor & Seraph Crystals
+
+Seraph Vendors no longer change what they sell during UVHM.
+> This was to make Seraph Guardian loot more special with the release of UVHM but it felt very short sighted in execution so we've made it consistent.
+
+Seraph Vendors sell items for 100 Seraph Crystals instead of 120.
+> You can only hold 500 crystals normally, this cannot be evenly divided, why.
+
+Seraph Crystals drop in larger quantities the higher the OP level, specifically 20% more per OP level.
+> It's somewhat common to kill OP0 Seraph Guardians with OP level gear to quickly farm crystals, this has been done to make on-level raiding a bit more rewarding.
