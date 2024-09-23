@@ -81,3 +81,13 @@ Base Stats
 * Elemental Effect Damage: 1 -> 3
 * Elemental Effect Chance: 1 -> 1.25
 ```
+
+Zoom Attributes:
+```
+None
+```
+
+Weapon Attributes:
+```
+None
+```
