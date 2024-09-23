@@ -25,7 +25,7 @@ Weapon Attributes:
 ```
 * Max Accuracy (PreAdd): +2
 * Critical Hit Damage (PreAdd): +50%
-* Projectile Speed Multiplier (PreAdd): +30%
+* Projectile Speed (PreAdd): +30%
 ```
 
 ## Jakobs Rifles
@@ -46,7 +46,7 @@ Weapon Attributes:
 * Min Accuracy (PreAdd): -1
 * Max Accuracy (PreAdd): +2
 * Accuracy Recovery (PreAdd): +2
-* Extra Shot Chance (PreAdd): +50%
+* Critical Hit Damage (PreAdd): +50%
 ```
 
 ## Jakobs Snipers
@@ -89,5 +89,5 @@ Weapon Attributes:
 * Max Accuracy (PreAdd): +5
 * Accuracy Recovery (PreAdd): +1
 * Critical Hit Damage (PreAdd): +30%
-* Projectile Speed Multiplier (Scale): +50%
+* Projectile Speed (Scale): +50%
 ```
