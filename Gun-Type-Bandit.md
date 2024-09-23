@@ -1,6 +1,6 @@
 ## Notes
 
-Bandit Guns have had their gimmick expanded since it currently is lacking.
+Bandit Guns have had their gimmick expanded since it is lacking in both usefulness and personality.
 
 Notable changes include:
 * Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
