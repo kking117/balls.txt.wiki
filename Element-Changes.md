@@ -68,7 +68,7 @@ Damage Multipliers:
 * Armor: x1
 * Shield: x1
 
-Slagged Attributes:
+Slag Attributes:
 ```
 * Damage Resistance (Scale): -50% (-12.5% against Slag)
 * Movement Speed (Scale): -50%
