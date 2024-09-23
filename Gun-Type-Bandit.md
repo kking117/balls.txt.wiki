@@ -5,7 +5,7 @@ Bandit Guns have had their gimmick expanded since it currently is lacking.
 Notable changes include:
 * Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
 * Guns can fire twice randomly or instead get increased projectile counts.
-* Worse Min Accuracy but better Max Accuracy, to support a close range spray and pray style.
+* Worse Min Accuracy but better Max Accuracy, to support a close-mid range hip fire heavy play style.
 * Damage increases.
 
 ## Bandit Pistols
