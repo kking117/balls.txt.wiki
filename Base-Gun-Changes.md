@@ -26,7 +26,7 @@ Launchers have been rebalanced to be closer to BL1 and BL3. Key changes include:
 * Ammo drops at the same rate as Snipers.
 * Can regenerate ammo.
 
-> Plays the role of being a fairly easy to use burst damage option with a large downtime. Rather than a slightly disappoint super weapon.
+> Plays the role of being a fairly easy to use burst damage option with a large downtime. Rather than a slightly disappointing super gun.
 
 # Bandit
 
