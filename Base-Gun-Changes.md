@@ -187,3 +187,21 @@ No changes.
 ## Launchers
 
 * Classed as a Heavy Launcher, gaining increased damage and ammo per shot cost.
+
+# Vladof
+
+Vladof Guns haven't been given any major changes.
+
+# Pistols
+
+No changes.
+
+* Fire Rate increased.
+
+## Snipers
+
+No changes.
+
+## Launchers
+
+* Classed as a Light Launcher.
