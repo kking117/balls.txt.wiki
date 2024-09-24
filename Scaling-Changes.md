@@ -9,8 +9,10 @@ Gun Base Damage = 8 * (Item Level^1.13)
 
 # Player
 
-Melee damage now scales like skill damage, matching how Krieg's works. (Gets +2% damage per level)
-> This also applies to bladed guns, meaning Krieg can use them without worry.
+Melee damage now scales like skill damage, matching how Krieg's is handled.<br>
+Old Formula: Melee Damage = 20 * (Player Stage^1.13)<br>
+New Formula: Melee Damage = 20 * (Player Stage^1.09) * (1 + (Player Stage * 0.02))<br>
+> Mainly done to allow Krieg to use bladed guns without worry, but is also a buff to improvised melee.
 
 # Enemy
 
