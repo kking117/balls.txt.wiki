@@ -192,7 +192,7 @@ No changes.
 
 Vladof Guns haven't been given any major changes.
 
-# Pistols
+## Pistols
 
 No changes.
 
