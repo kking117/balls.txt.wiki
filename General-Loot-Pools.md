@@ -1,8 +1,7 @@
 # Overview
 
 This section covers changes to general loot pools, this doesn't go into anything NPC specific.
-Note that this doesn't cover everything that drops in these pools, only those related to gear and progression.
-
+Note that this doesn't cover everything that drops in these pools, money, ammo and health drops have been omitted.
 
 # Standard Pool
 
