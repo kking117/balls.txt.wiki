@@ -324,7 +324,7 @@ Rarity: Unique
 * Parts are fixed at level 1, making it almost identical to a White Jakobs.
 * Can spawn with elements.
 
-**Attributes Changes:**
+**Attribute Changes:**
 * Is Semi-Auto, increasing fire rate and lowering damage.
 * Spread is reduced.
 * Accuracy is increased.
@@ -341,7 +341,7 @@ Rarity: Legendary
 **Dedicated Loot Sources:**
 * Saturn
 
-**Attributes Changes:**
+**Attribute Changes:**
 * Damage increased.
 * Damage increased further while bursting, to match Dahl gun changes.
 * Fire Rate while bursting reduced, to match Hyperion sniper changes.
@@ -367,7 +367,7 @@ Rarity: Unique
 **Firing Mode:**
 * Shares its firing mode with Maliwan Launchers.
 
-**Attributes Changes:**
+**Attribute Changes:**
 * Reduced ammo per shot. (2 -> 1)
 * Reduced projectile count. (3 -> 1)
 * Damage increased.
@@ -384,7 +384,7 @@ Rarity: Legendary
 **Dedicated Loot Sources:**
 * King Mong
 
-**Attributes Changes:**
+**Attribute Changes:**
 * Increased spread.
 
 > A subtle nerf, the increased spread means smaller targets are more likely to avoid damage and it requires you to get closer for full value.
