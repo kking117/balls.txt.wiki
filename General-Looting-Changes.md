@@ -8,26 +8,26 @@ Generally the progression for good loot looks something like this:
 
 # Dedicated Drop Rates
 
-Dedicated drops are more likely at certain levels:
-```
-Vanilla Legendary = 10%
-Vanilla Unique = 10% - 30%
-Base = 5%
-Level 31+ = 10%
-Level 51+ = 15%
-Level 62+ = 20%
-Level 73+ = 25%
-OP1 = 26%
-OP2 = 28%
-OP3 = 31%
-OP4 = 35%
-OP5 = 40%
-OP6 = 46%
-OP7 = 53%
-OP8 = 61%
-OP9 = 70%
-OP10 = 80%
-```
+Dedicated drops are more likely at certain levels, for reference dedicated drops are usually 10% but can vary from 10-30%.
+
+Level | Drop Rate
+---|---|
+1+ | 5%
+31+ | 10%
+51+ | 15%
+62+ | 20%
+73+ | 25%
+OP1 | 26%
+OP2 | 28%
+OP3 | 31%
+OP4 | 35%
+OP5 | 40%
+OP6 | 46%
+OP7 | 53%
+OP8 | 61%
+OP9 | 70%
+OP10 | 80%
+
 Additionally many dedicated loot pools have been de-bloated and separated. Before an enemy like Saturn would roll a 10% for a dedicated drop, then said drop was a split between a Customization, the Invader or the Hive. Now it will roll to drop each item individually.
 
 Lastly Raid Bosses will drop all of their dedicated loot every time, even in NVHM.
@@ -45,7 +45,7 @@ Gearbox Rifle
 Vault Hunter Relic
 ```
 
-> Makes World Drops more exciting and allows players to try out loot they wouldn't normally go out of their way for.
+> Makes World Drops more varied and allows players to try out loot they wouldn't normally go out of their way for.
 
 # Chest Loot
 
@@ -53,30 +53,44 @@ In Borderlands 2 most loot chests can be separated into two categories: Common a
 
 The portable toilets you see in many bandit areas draw from the Common Chest pool, while the Red Car you see in some bandit areas draw from the Red Chest pool.
 
-These two pools have been modified to give better gear, here are their drop weights (also the unmodded red chest weights so I can shame them):
-```
-Common Chest:
-White: 50 (36.23%) (Removed in TVHM+)
-Green: 50 (36.23%) (44.23%)
-Blue: 25 (18.12%) (22.12%)
-Purple: 12 (8.7%) (10.62%)
-E-Tech: 0.5 (0.36%) (0.44%)
-World Drop: 0.5 (0.36%) (0.44%)
+These two pools have been modified to give better gear, here are their drop weights plus the original values so I can shame them:
 
-Red Chest:
-Green: 25 (39.68%) (Removed in TVHM+)
-Blue: 25 (39.68%) (65.79%)
-Purple: 10 (15.87%) (26.32%)
-E-Tech: 2.5  (3.97%) (6.58%)
-World Drop: 0.5 (0.79%) (1.32%)
+**Common Chest Modded**
+Rarity | Weight | Chance | Chance TVHM+
+---|---|---|---|
+White | 50 | 36.23% | Removed
+Green | 50 | 36.23% | 44.23%
+Blue | 25 | 18.12% | 22.12%
+Purple | 12 | 8.7% | 10.62%
+E-Tech | 0.5 | 0.36% | 0.44%
+World Drop | 0.5 | 0.36% | 0.44%
 
-Red Chest in Vanilla:
-Green: 10 (86.88%)
-Blue: 1 (8.69%)
-Purple: 0.25 (2.17%)
-E-Tech: 0.25 (2.17%)
-World Drop: 0.01 (0.087%)
-```
+**Red Chest Modded**
+Rarity | Weight | Chance | Chance TVHM+
+---|---|---|---|
+Green | 25 | 39.68% | Removed
+Blue | 25 | 39.68% | 65.79%
+Purple | 10 | 15.87% | 26.32%
+E-Tech | 2.5 | 3.97% | 6.58%
+World Drop | 0.5 | 0.79% | 1.32%
+
+**Common Chest Vanilla**
+Rarity | Weight | Chance
+---|---|---|
+White | 5 | 38.61%
+Green | 6.6 | 50.97%
+Blue | 0.35 | 2.7%
+Purple | 0.05 | 0.39%
+E-Tech | 0.05 | 0.39%
+
+**Red Chest Vanilla**
+Rarity | Weight | Chance
+---|---|---|
+Green | 10 | 86.88%
+Blue | 1 | 8.69%
+Purple | 0.25 | 2.17%
+E-Tech | 0.25 | 2.17%
+World Drop | 0.01 | 0.087%
 
 Additionally, Badass, Boss and Raid Boss drop pools typically drop a few items from these pools, meaning their drops will improve slightly in TVHM+.
 
