@@ -93,3 +93,26 @@ No changes.
 * Spread reduced further during ADS.
 
 > Boosting fire rate really helps with their damage output and inverse recoil.
+
+# Jakobs
+
+Outside of Snipers and Special gear, Jakobs has not gotten any large changes.<br>
+Notable changes include:
+* Snipers are usually Bolt-Action with massively increased base damage.
+* Pistols are classed as Revolvers, gaining increased damage and ammo consumption.
+
+## Pistols
+
+* Classed as a Revolver, gaining increased damage and ammo consumption.
+
+## Rifles
+
+No changes.
+
+## Shotguns
+
+No changes.
+
+## Snipers
+
+* Always Bolt-Action, gaining a massive damage increase and massive fire rate reduction.
