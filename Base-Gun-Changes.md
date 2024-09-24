@@ -103,7 +103,7 @@ Notable changes include:
 
 ## Pistols
 
-* Classed as a Revolver, gaining increased damage and ammo consumption.
+* Classed as a Revolver, gaining increased damage and ammo per shot cost.
 
 ## Rifles
 
@@ -116,3 +116,30 @@ No changes.
 ## Snipers
 
 * Always Bolt-Action, gaining a massive damage increase and massive fire rate reduction.
+
+# Maliwan
+
+While Maliwan hasn't been given direct changes, it has benefited greatly from the overhaul to Elemental Effect.
+Notable Changes Include:
+* Pistols are classed as a Revolver, gaining increased damage and ammo consumption.
+* Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
+* No increased ammo consumption from certain E-Tech Parts.
+* Elemental Effect Damage and Chance is moved to the base stats so it benefits more from stat multipliers.
+
+## Pistols
+
+* Classed as a Revolver, gaining increased damage.
+
+> Didn't actually get the ammo per shot cost increase, since they always felt a bit lacking even with splash.
+
+## SMGs
+
+No changes.
+
+## Snipers
+
+No changes.
+
+## Launchers
+
+* Counts as a Heavy launcher, gaining increased damage and ammo per shot cost.
