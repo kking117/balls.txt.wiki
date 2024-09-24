@@ -1,7 +1,6 @@
 # Bandit
 
-Bandit Guns have had their gimmick expanded since it is lacking in both usefulness and personality.
-
+Bandit Guns have had their gimmick expanded since it is lacking in both usefulness and personality.<br>
 Notable changes include:
 * Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
 * Guns can fire twice randomly or instead get increased projectile counts.
@@ -43,3 +42,28 @@ Just after the Mag Box lid is bumped down with their fist.
 ## Launchers
 
 * Counts as a Heavy launcher, gaining increased damage and ammo per shot cost.
+
+# Dahl
+
+Dahl Guns have been given changes to lessen carpal tunnel and be slightly less part dependent.<br>
+Notable changes include:
+* Standardized burst counts, no longer do you need a Dahl Grip or Barrel to increase the burst count.
+* Damage increase when bursting.
+
+## Pistols
+
+* Fires full auto at the hip.
+* Standard burst count of 3.
+
+## SMGs
+
+* Standard burst count of 5.
+
+## Rifles
+
+* Damage increased.
+* Standard burst count of 5.
+
+## Snipers
+
+* Standard burst count of 2.
