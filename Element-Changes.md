@@ -9,6 +9,20 @@ Flesh | x1.5 | x1.75
 Armor | x0.75 | x0.4
 Shield | x0.75 | x0.4
 
+Additionally base elemental effect damage now varies based on the gun's type:
+
+Gun | Base Elemental Effect Damage | Maliwan
+---|---|---
+Vanilla | 1 | 1
+Pistols | 1 | N/A
+Revolvers | 1.5 | 1.875
+SMGs | 1 | 1.25
+Rifles | 1 | N/A
+Shotguns | 1 | N/A
+Snipers | 1.5 | 1.875
+Light Launchers | 1.5 | N/A
+Heavy Launchers | 3 | 3.75
+
 # Non-Elemental
 
 Health | NVHM | TVHM+
