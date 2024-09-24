@@ -1,1 +1,19 @@
+# Overview
 This is balls.txt a WIP BLCMM mod for Borderlands 2. It is currently not available publicly, this Wiki serves to give as much information as possible about the changes made with notes to give insight on certain changes.
+
+# Terminology
+This briefly explains a few terms used in this Wiki and sometimes by the mod itself to better clarify how things work.
+
+**Champion**<br>
+A property that an NPC can have, affects how their Health and Damage scales and prevents them from regenerating healing in UVHM.
+Typically used by Badasses, Named Enemies and Bosses.
+
+**Game Stage**<br>
+The level stat of the world. For example in NVHM the Bloodshot Stronghold has a Game Stage of 11.
+In UVHM the Game Stage is equal to the Highest Player's Level or the Host's OP Level.
+
+**Player Stage**<br>
+The level stat of the Player, however unlike Player Level it also accounts for OP Levels.
+
+**NVHM, TVHM and UVHM**<br>
+Abbreviations for Normal Vault Hunter Mode, True Vault Hunter Mode and Ultimate Vault Hunter Mode.
