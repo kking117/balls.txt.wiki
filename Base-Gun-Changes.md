@@ -1,4 +1,4 @@
-# General Pistol
+# General Pistols
 
 Can be broken into two groups:
 * Pistols, the standard.
@@ -12,7 +12,7 @@ Can be broken into two groups:
 
 > These are the few things that suck on Rifles.
 
-# General Launcher
+# General Launchers
 
 Can be broken into two groups:
 * Light Launcher, the standard.
