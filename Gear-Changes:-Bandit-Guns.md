@@ -13,8 +13,7 @@ Rifles:
 * [CHOPPER](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#chopper)
 
 # Tenderbox
-Replaces: Tinderbox
-
+Replaces: Tinderbox<br>
 Class: Pistol
 
 **Dedicated Loot Sources:**
@@ -45,8 +44,7 @@ Recoil (Scale): -50%
 > The Tinderbox is very disappointing as a weapon, also it's lame that Flynt doesn't drop anything close to a flamethrower so we've fixed both.
 
 # Gub
-Replaces: Vanilla
-
+Replaces: Vanilla<br>
 Class: Pistol
 
 **Dedicated Loot Sources:**
@@ -65,8 +63,7 @@ Recoil (Scale): +30%
 > Damage was slightly reduced, but we increased the base damage of Bandit Pistols so it evens out.
 
 # Bone Shredder
-Replaces: Vanilla
-
+Replaces: Vanilla<br>
 Class: SMG
 
 **Dedicated Loot Sources:**
@@ -90,8 +87,7 @@ Recoil (Scale): +75%
 > We have double anarchy at home.
 
 # Orc
-Replaces: Vanilla
-
+Replaces: Vanilla<br>
 Class: SMG
 
 **Dedicated Loot Sources:**
@@ -113,8 +109,7 @@ Burst Recoil (Scale): -15%
 > A +10% Damage and -20% Spread were coded on the barrel but it was marked for Dahl only, we've removed that check, it was likely there because the Devs used a Dahl Barrel as a base and forgot to remove it.
 
 # Slagga
-Replaces: Vanilla
-
+Replaces: Vanilla<br>
 Class: SMG
 
 **Dedicated Loot Sources:**
@@ -125,8 +120,7 @@ Class: SMG
 > Unchanged, and likely to stay that way.
 
 # Tattler
-Replaces: Vanilla
-
+Replaces: Vanilla<br>
 Class: SMG
 
 **Part Notes:**
@@ -140,8 +134,7 @@ Class: SMG
 > Unchanged, may change in the future.
 
 # CHOPPER
-Replaces: Vanilla
-
+Replaces: Vanilla<br>
 Class: Rifle
 
 **Dedicated Loot Sources:**
