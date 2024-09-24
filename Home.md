@@ -4,6 +4,12 @@ This is balls.txt a WIP BLCMM mod for Borderlands 2. It is currently not availab
 # Terminology
 This briefly explains a few terms used in this Wiki and sometimes by the mod itself to better clarify how things work.
 
+**Rifle**<br>
+Used to refer to the Assault Rifle class of guns.
+
+**Sniper**<br>
+Used to refer to the Sniper Rifle class of guns.
+
 **Champion**<br>
 A property that an NPC can have, affects how their Health and Damage scales and prevents them from regenerating health in UVHM.
 Typically used by Badasses, Named Enemies and Bosses.
