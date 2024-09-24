@@ -22,6 +22,8 @@ Shotguns
 * [Teeth of Terramorphous](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#teeth-of-terramorphous)
 
 Snipers
+* [Gearbox Sniper](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#gearbox-sniper)
+* [Invader](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#invader)
 
 Launchers
 * [Roaster](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roaster)
@@ -219,7 +221,7 @@ Rarity: Unique
 * Functionally identical to a Quad Barrel.
 * Ammo Per Shot reduced. (4 -> 3)
 
-> There was almost nothing separating the Thre Dog from a normal Triple Barreled Bandit Shotgun. It wasn't good it was just that Blue Bandit Shotguns are good and it was a somewhat reliable source in the early game.
+> There was very little separating the Thre Dog from a normal Triple Barreled Bandit Shotgun. It's just that Blue Bandit Shotguns are solid and it was a somewhat reliable source in the early game while being a cut above its rarity.
 
 # RokSalt
 Replaces: Vanilla<br>
@@ -308,6 +310,44 @@ Rarity: Legendary
 * Damage increased.
 
 > All changes were made to make the Shotgun feel much chunkier and potent against larger enemies.
+
+# Gearbox Sniper
+Replaces: Vanilla<br>
+Class: Sniper<br>
+Manufacturer: Jakobs<br>
+Rarity: Unique
+
+**Dedicated Loot Sources:**
+* Knuckle Dragger
+
+**Part Notes:**
+* Parts are fixed at level 1, making it almost identical to a White Jakobs.
+* Can spawn with elements.
+
+**Attributes Changes:**
+* Is Semi-Auto, increasing fire rate and lowering damage.
+* Spread is reduced.
+* Accuracy is increased.
+* Recoil is reduced.
+
+> Gearbox guns are now generally better than a Purple, this is also the only Semi-Auto Jakobs in the game now.
+
+# Invader
+Replaces: Vanilla<br>
+Class: Sniper<br>
+Manufacturer: Hyperion<br>
+Rarity: Legendary
+
+**Dedicated Loot Sources:**
+* Saturn
+
+**Attributes Changes:**
+* Damage increased.
+* Damage increased further while bursting, to match Dahl gun changes.
+* Fire Rate while bursting reduced, to match Hyperion sniper changes.
+* Max Inaccuracy reduced.
+
+> Trust me it needed every single buff here, it takes so much and gives little in return.
 
 # Roaster
 Replaces: Vanilla<br>
