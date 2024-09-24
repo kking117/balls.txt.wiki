@@ -5,7 +5,7 @@ This is balls.txt a WIP BLCMM mod for Borderlands 2. It is currently not availab
 This briefly explains a few terms used in this Wiki and sometimes by the mod itself to better clarify how things work.
 
 **Champion**<br>
-A property that an NPC can have, affects how their Health and Damage scales and prevents them from regenerating healing in UVHM.
+A property that an NPC can have, affects how their Health and Damage scales and prevents them from regenerating health in UVHM.
 Typically used by Badasses, Named Enemies and Bosses.
 
 **Game Stage**<br>
