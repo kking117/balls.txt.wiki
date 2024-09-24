@@ -1,27 +1,29 @@
 # Contents
-Pistols:
+Pistols
 * [Tenderbox](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#tenderbox)
 * [Gub](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#gub)
 
-SMGs:
+SMGs
 * [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#bone-shredder)
 * [Orc](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#orc)
 * [Slagga](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#slagga)
 * [Tattler](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#tattler)
 
-Rifles:
+Rifles
 * [CHOPPER](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#chopper)
 * [Madhous!](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#madhous)
 * [Remakyr](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#remakyr)
 
-Shotguns:
+Shotguns
 * [Thre Dog](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#thre-dog)
 * [RokSalt](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roksalt)
 * [Jolly Roger](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#jolly-roger)
 * [Sledge's Shotgun](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#sledges-shotgun)
 * [Teeth of Terramorphous](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#teeth-of-terramorphous)
 
-Launchers:
+Snipers
+
+Launchers
 * [Roaster](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roaster)
 * [Badaboom](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#badaboom)
 
@@ -35,14 +37,14 @@ Rarity: Unique
 * Captain Flynt
 * Sparky Flynt
 
+**Part Notes:**
+* Cannot spawn with a sight.
+* Uses a Blue Bandit Body.
+
 **Firing Mode:**
 * Fires piercing, short-lived balls of plasma that slow down.
 * Bullet explodes 7 times over its lifetime.
 * Splash is 100% Grenade damage.
-
-**Part Notes:**
-* Cannot spawn with a sight.
-* Uses a Blue Bandit Body.
 
 **Attribute Changes:**
 * Increased elemental effect chance.
@@ -189,7 +191,7 @@ Rarity: Effervescent
 * Haderax the Invincible
 
 **Firing Mode:**
-* Fires three Holopoint E-Tech shots, that explode for 80% Grenade splash.
+* Fires three Holopoint E-Tech shots, that explode for 80% Grenade splash on impact.
 * One shot always goes straight.
 * The other two shots split evenly at the sides.
 * Follows a pattern where the two shots come out wider with each shot before resetting.
@@ -242,8 +244,6 @@ Rarity: Unique
 * Very minor general stat improvements.
 
 > This is likely a carry over from UCP.
-
-> Unchanged, and likely to stay that way.
 
 # Jolly Roger
 Replaces: Vanilla<br>
@@ -321,11 +321,11 @@ Rarity: Unique
 **Mission Rewards:**
 * Note for Self-Person
 
-**Firing Mode:**
-* Shares its firing mode with Maliwan Launchers.
-
 **Part Notes:**
 * Uses a Blue Bandit Body.
+
+**Firing Mode:**
+* Shares its firing mode with Maliwan Launchers.
 
 **Attributes Changes:**
 * Reduced ammo per shot. (2 -> 1)
