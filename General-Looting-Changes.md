@@ -115,7 +115,7 @@ Lastly, item of the day costs 333 Torgue Tokens instead of 613 and the Deadly Bl
 
 # Seraph Vendor & Seraph Crystals
 
-Seraph Vendors no longer change what they sell during UVHM.
+Seraph Vendors always use their UVHM pool.
 > This was to make Seraph Guardian loot more special with the release of UVHM but it felt very short sighted in execution so we've made it consistent.
 
 Seraph Vendors sell items for 100 Seraph Crystals instead of 120.
