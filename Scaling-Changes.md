@@ -5,7 +5,7 @@ Here's some base game formulas if you want to math out how it would look:<br>
 Player Health = 80 * (Level^1.13)<br>
 Gun Base Damage = 8 * (Item Level^1.13)
 
-> Mainly to de-bloat stat values later on and reduce how quickly gear becomes obsolete, it's also the closer to BL3's scaling.
+> Mainly to de-bloat stat values later on and reduce how quickly gear becomes obsolete, it's also closer to BL3's scaling.
 
 # Player
 
