@@ -23,6 +23,7 @@ Shotguns
 
 Snipers
 * [Gearbox Sniper](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#gearbox-sniper)
+* [Fremington's Edge](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#fremingtons-edge)
 * [Invader](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#invader)
 
 Launchers
@@ -332,6 +333,25 @@ Rarity: Unique
 
 > Gearbox guns are now generally better than a Purple, this is also the only Semi-Auto Jakobs in the game now.
 
+# Fremington's Edge
+Replaces: Vanilla<br>
+Class: Sniper<br>
+Manufacturer: Hyperion<br>
+Rarity: Unique
+
+**Dedicated Loot Sources:**
+* Reeth
+
+**Part Notes:**
+* Has a unique Scope Part.
+* Bladed
+
+**Attribute Changes:**
+* Works like a Shotgun while at the hip, with a projectile count of 5.
+* Works like a Sniper while aiming, with increased Critical Hit Damage.
+
+> Effective, Maybe? Interesting, not really. Fires like a shotgun at the hip to make it more interesting and to help offset the awkwardness of its zoom strength. Also Snipers have pretty good elemental effect stats so it's probably quite strong with the extra projectiles now.
+
 # Invader
 Replaces: Vanilla<br>
 Class: Sniper<br>
@@ -344,10 +364,10 @@ Rarity: Legendary
 **Attribute Changes:**
 * Damage increased.
 * Damage increased further while bursting, to match Dahl gun changes.
-* Fire Rate while bursting reduced, to match Hyperion sniper changes.
+* Fire Rate while bursting reduced, to match Hyperion Sniper changes.
 * Max Inaccuracy reduced.
 
-> Trust me it needed every single buff here, it takes so much and gives little in return.
+> Trust me it needed every single buff here, it takes so much and gives little in return. A White Droog can probably match its performance.
 
 # Roaster
 Replaces: Vanilla<br>
