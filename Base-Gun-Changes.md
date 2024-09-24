@@ -41,7 +41,7 @@ Just after the Mag Box lid is bumped down with their fist.
 
 ## Launchers
 
-* Counts as a Heavy launcher, gaining increased damage and ammo per shot cost.
+* Classed as a Heavy launcher, gaining increased damage and ammo per shot cost.
 
 # Dahl
 
@@ -142,7 +142,7 @@ No changes.
 
 ## Launchers
 
-* Counts as a Heavy launcher, gaining increased damage and ammo per shot cost.
+* Classed as a Heavy launcher, gaining increased damage and ammo per shot cost.
 
 # Tediore
 
@@ -162,4 +162,28 @@ No changes.
 
 ## Launchers
 
-* Counts as a Light Launcher.
+* Classed as a Light Launcher.
+
+## Torgue
+
+Torgue Guns haven't been given any major changes a part from some class changes.
+Notable Changes Include:
+* Pistols are classed as a Revolver, gaining increased damage and ammo consumption.
+* Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
+* Increased damage from certain E-Tech parts.
+
+## Pistols
+
+* Classed as a Revolver, gaining increased damage and ammo per shot cost.
+
+## Rifles
+
+* Damage increased.
+
+## Shotguns
+
+No changes.
+
+## Launchers
+
+* Classed as a Heavy Launcher, gaining increased damage and ammo per shot cost.
