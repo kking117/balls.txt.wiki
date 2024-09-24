@@ -14,6 +14,13 @@ Rifles:
 * [Madhous!](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#madhous)
 * [Remakyr](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#remakyr)
 
+Shotguns:
+* [Thre Dog](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#thre-dog)
+* [RokSalt](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roksalt)
+* [Jolly Roger](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#jolly-roger)
+* [Sledge's Shotgun](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#sledges-shotgun)
+* [Teeth of Terramorphous](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#teeth-of-terramorphous)
+
 Launchers:
 * [Roaster](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roaster)
 * [Badaboom](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#badaboom)
@@ -86,6 +93,8 @@ Rarity: Unique
 
 **Dedicated Loot Sources:**
 * Warlord Slog
+
+**Mission Rewards:**
 * Magic Slaughter: Round 5
 
 **Part Notes:**
@@ -191,6 +200,115 @@ Rarity: Effervescent
 
 > Made sure that every manufacturer has an Effervescent Gun. This addresses the Peak Opener being fairly unoriginal and the Madhous! leaving a spot for a less gimmicky Bandit Rifle to fill.
 
+# Thre Dog
+Replaces: Vanilla<br>
+Class: Shotgun<br>
+Manufacturer: Bandit<br>
+Rarity: Unique
+
+**Dedicated Loot Sources:**
+* Rouf
+
+**Part Notes:**
+* Uses a Blue Bandit Body.
+* Bladed
+
+**Attributes Changes:**
+* Functionally identical to a Quad Barrel.
+* Ammo Per Shot reduced. (4 -> 3)
+
+> There was almost nothing separating the Thre Dog from a normal Triple Barreled Bandit Shotgun. It wasn't good it was just that Blue Bandit Shotguns are good and it was a somewhat reliable source in the early game.
+
+# RokSalt
+Replaces: Vanilla<br>
+Class: Shotgun<br>
+Manufacturer: Bandit<br>
+Rarity: Unique
+
+**Dedicated Loot Sources:**
+* Flinter
+* Dan
+* Lee
+* Mick
+* Ralph
+
+**Mission Rewards:**
+* Splinter Group
+
+**Part Notes:**
+* Uses a Blue Bandit Body.
+
+**Attributes Changes:**
+* Very minor general stat improvements.
+
+> This is likely a carry over from UCP.
+
+> Unchanged, and likely to stay that way.
+
+# Jolly Roger
+Replaces: Vanilla<br>
+Class: Shotgun<br>
+Manufacturer: Bandit<br>
+Rarity: Unique
+
+**Dedicated Loot Sources:**
+* Deckhand
+
+**Mission Rewards:**
+* Just Desserts For Desert Deserters
+
+**Part Notes:**
+* Uses a Blue Bandit Body.
+* Bladed
+
+> Unchanged, may change in the future.
+
+# Sledge's Shotgun
+Replaces: Vanilla<br>
+Class: Shotgun<br>
+Manufacturer: Bandit<br>
+Rarity: Legendary
+
+**Dedicated Loot Sources:**
+* Smash-Head
+* Muscles
+
+**Part Notes:**
+* Bladed
+
+**Attribute Changes:**
+* Fires twice as many projectiles for twice the cost instead of bursting.
+* Fire Rate reduced.
+
+> Bandit Shotguns just look wrong firing fast, so it now fires twice as much projectiles and ammo per shot.
+
+# Teeth of Terramorphous
+Replaces: Vanilla<br>
+Class: Shotgun<br>
+Manufacturer: Bandit<br>
+Rarity: Legendary
+
+**Dedicated Loot Sources:**
+* Terramorphous the Invincible
+
+**Part Notes:**
+* Uses a Purple Bandit Body, like other Legendaries.
+* Bladed
+
+**Firing Mode:**
+* Shots come out wider and penetrate.
+* Blast Radius on the finishing explosion is increased.
+* Deals 180% Grenade splash on the finishing explosion, unchanged.
+* Deals 50% Grenade splash on impact, unchanged.
+
+**Attribute Changes:**
+* Projectile Count adjusted due to Bandit Shotgun changes.
+* Ammo Per Shot increased. (1 -> 2)
+* Fire Rate reduced.
+* Damage increased.
+
+> All changes were made to make the Shotgun feel much chunkier and potent against larger enemies.
+
 # Roaster
 Replaces: Vanilla<br>
 Class: Launcher<br>
@@ -198,7 +316,9 @@ Manufacturer: Bandit<br>
 Rarity: Unique
 
 **Dedicated Loot Sources:**
-* Smash Head
+* Smash-Head
+
+**Mission Rewards:**
 * Note for Self-Person
 
 **Firing Mode:**
