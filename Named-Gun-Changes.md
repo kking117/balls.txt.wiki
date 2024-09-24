@@ -1,16 +1,16 @@
 # Contents
 Pistols:
-* [Tenderbox](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#tenderbox)
-* [Gub](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#gub)
+* [Tenderbox](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#tenderbox)
+* [Gub](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#gub)
 
 SMGs:
-* [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#bone-shredder)
-* [Orc](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#orc)
-* [Slagga](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#slagga)
-* [Tattler](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#tattler)
+* [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#bone-shredder)
+* [Orc](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#orc)
+* [Slagga](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#slagga)
+* [Tattler](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#tattler)
 
 Rifles:
-* [CHOPPER](https://github.com/kking117/balls.txt/wiki/Gear-Changes%3A-Bandit-Guns/#chopper)
+* [CHOPPER](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#chopper)
 
 # Tenderbox
 Replaces: Tinderbox<br>
@@ -29,17 +29,10 @@ Class: Pistol
 * Cannot spawn with a sight.
 * Uses a Blue Bandit Body.
 
-**Barrel Attributes:**
-```
-Elemental Effect Damage (Scale): +20%
-Fire Rate (Scale): -60%
-Damage (Scale): -80%
-Extra Shot Chance (PreAdd): -25%
-Min Accuracy (Scale): -100%
-Max Accuracy (Scale): -75%
-Accuracy Recovery (Scale): +25%
-Recoil (Scale): -50%
-```
+**Attribute Changes:**
+* Increased elemental effect chance.
+* Higher fire rate.
+* Lowered damage and clip size.
 
 > The Tinderbox is very disappointing as a weapon, also it's lame that Flynt doesn't drop anything close to a flamethrower so we've fixed both.
 
@@ -50,15 +43,8 @@ Class: Pistol
 **Dedicated Loot Sources:**
 * Laney White
 
-**Barrel Attributes:**
-```
-Damage (Scale): +80%
-Clip Size (PreAdd): +28
-Projectile Speed (Scale): -100%
-Spread (Scale): -10%
-Min Accuracy (Scale): +10%
-Recoil (Scale): +30%
-```
+**Attribute Changes:**
+* Reduced damage slightly.
 
 > Damage was slightly reduced, but we increased the base damage of Bandit Pistols so it evens out.
 
@@ -74,15 +60,9 @@ Class: SMG
 * Uses a Blue Bandit Body.
 * Bladed
 
-**Barrel Attributes:**
-```
-Damage (Scale): -42%
-Projectile Count (PreAdd): +3
-Shot Cost (PreAdd): +1
-Spread (PreAdd): +2.4
-Spread (Scale): +75%
-Recoil (Scale): +75%
-```
+**Attribute Changes:**
+* Projectile Count increased to 4.
+* Spread increased to match.
 
 > We have double anarchy at home.
 
@@ -92,21 +72,17 @@ Class: SMG
 
 **Dedicated Loot Sources:**
 * Warlord Slog
+* Magic Slaughter: Round 5
 
 **Part Notes:**
 * Uses a Blue Bandit Body.
 * Bladed
 
-**Barrel Attributes:**
-```
-Damage (Scale): +10%
-Spread (Scale): -45%
-Recoil (Scale): -50%
-Max Accuracy (Scale): -50%
-Burst Recoil (Scale): -15%
-```
+**Attribute Changes:**
+* Increased damage.
+* Reduced spread.
 
-> A +10% Damage and -20% Spread were coded on the barrel but it was marked for Dahl only, we've removed that check, it was likely there because the Devs used a Dahl Barrel as a base and forgot to remove it.
+> The extra stats were already coded on the barrel, but was unused since it required the gun to be a Dahl, likely because the Devs used a Dahl Barrel as a base.
 
 # Slagga
 Replaces: Vanilla<br>
@@ -149,18 +125,8 @@ Class: Rifle
 * Uses a Blue Bandit Body.
 * Bladed
 
-**Barrel Attributes:**
-```
-Damage (Scale): +10%
-Fire Rate (PreAdd): -0.08
-Clip Size (PreAdd): +1400
-Spread (Scale): +25%
-Spread (PreAdd): +5
-Max Accuracy (Scale): +50%
-Recoil (Scale): +50%
-Burst Count (PreAdd): +9999
-Shot Cost (PreAdd): +2
-Projectile Count (PreAdd): +2
-```
+**Attribute Changes:**
+* Shot Cost matches how many projectiles it fires. (5 -> 3)
+* Doubled Clip Size.
 
-> Mainly made the cost per shot match the amount of bullets fired.
+> Mainly made the cost per shot match the amount of bullets fired. Biggest buff is that it's actually obtainable.
