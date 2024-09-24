@@ -6,7 +6,7 @@ Note that this doesn't cover everything that drops in these pools, only those re
 
 # Standard Pool
 
-Used by most enemies that don't use any other loot pools.
+Used by most enemies that don't use any other loot pools. This pool is unchanged.
 
 Pool | Drop Rate | Quantity |
 ---|---|---|
