@@ -1,3 +1,33 @@
+# General Pistol
+
+Can be broken into two groups:
+* Pistols, the standard.
+* Revolvers, increased damage and shot cost.
+
+# General Rifles
+
+* Elemental Effect Chance increased.
+* Critical Hit Damage reduction removed.
+* Ammo drops give 21 instead of 18 ammo.
+
+> These are the few things that suck on Rifles.
+
+# General Launcher
+
+Can be broken into two groups:
+* Light Launcher, the standard.
+* Heavy Launcher, increased damage and shot cost.
+
+Launchers have been rebalanced to be closer to BL1 and BL3. Key changes include:
+* Damage reduced.
+* Clip Size increased.
+* Reload Speed increased.
+* Ammo pool increased.
+* Ammo drops at the same rate as Snipers.
+* Can regenerate ammo.
+
+> Plays the role of being a fairly easy to use burst damage option with a large downtime. Rather than a slightly disappoint super weapon.
+
 # Bandit
 
 Bandit Guns have had their gimmick expanded since it is lacking in both usefulness and personality.<br>
