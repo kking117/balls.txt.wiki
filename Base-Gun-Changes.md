@@ -34,12 +34,12 @@ Just after the Charging Handle starts getting pulled.
 **Blue and Purple Body Reload Cancel Timing:**<br>
 Just after the Mag Box lid is bumped down with their fist.
 
-## Bandit Shotguns
+## Shotguns
 
 * Damage reduced.
 * Reload Speed increased.
 * Projectile Count increased.
 
-## Bandit Launchers
+## Launchers
 
 * Counts as a Heavy launcher, gaining increased damage and ammo per shot cost.
