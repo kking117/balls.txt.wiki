@@ -18,6 +18,8 @@ The level stat of the Player, however unlike Player Level it also accounts for O
 **NVHM, TVHM and UVHM**<br>
 Abbreviations for Normal Vault Hunter Mode, True Vault Hunter Mode and Ultimate Vault Hunter Mode.
 
-
 **World Drop**<br>
 A term used for when any applicable loot source successfully rolls to drop an item from the Legendary item pool.
+
+**Splash Damage**<br>
+Used to mention Grenade and Rocket damage, some skills and items boost "Splash Damage", meaning it boosts these two damage types.
