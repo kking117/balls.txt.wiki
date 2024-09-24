@@ -136,7 +136,7 @@ Level Difference | Higher Level | Lower Level
 
 A select few guns in the game provide the Player with life steal while being held. This mod nerfs them in a way that makes them useful at all stages in the game. I'd rather not remove life steal since it creates a whole play style and it's fundamentally required for some Raid Bosses.
 
-Previously a gun like the Rubi would give x0.15 of all damage dealt as healing. Now it scales with your Game Stage.<br>
+Previously a gun like the Rubi would give x0.12 of all damage dealt as healing. Now it scales with your Game Stage.<br>
 The exact formula is: Healing = 0.95 ^ Game Stage<br>
 The lowest it can go is: x0.02
 
