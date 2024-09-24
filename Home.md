@@ -10,6 +10,9 @@ Used to refer to the Assault Rifle class of guns.
 **Sniper**<br>
 Used to refer to the Sniper Rifle class of guns.
 
+**Launcher**<br>
+Used to refer to the Rocket Launcher class of guns.
+
 **Champion**<br>
 A property that an NPC can have, affects how their Health and Damage scales and prevents them from regenerating health in UVHM.
 Typically used by Badasses, Named Enemies and Bosses.
