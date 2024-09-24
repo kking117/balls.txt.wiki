@@ -1,43 +1,52 @@
 # Mechanical Notes
 
-In vanilla, starting from TVHM, elements would deal an extra x1.5 against their effective match up, this has been removed.
+In vanilla, elements have different damage multipliers in TVHM+ and NVHM, this has been removed.<br>
+For reference this is what Fire looks like in vanilla:
 
-Example: Fire deals x1.5 in NVHM and x1.75 in TVHM+ respectively.
+Health | NVHM | TVHM+
+---|---|---
+Flesh | x1.5 | x1.75
+Armor | x0.75 | x0.4
+Shield | x0.75 | x0.4
 
 # Non-Elemental
 
-Damage Multipliers:
-* Flesh: x1
-* Armor: x1
-* Shield: x0.8
+Health | NVHM | TVHM+
+---|---|---
+Flesh | x1 | x1
+Armor | x0.8 | x0.8
+Shield | x1 | x1
 
 Additional Notes:
 * Guns without elemental capacitors gain an extra +100% Critical Hit Damage (PreAdd).
 
 # Explosive
 
-Damage Multipliers:
-* Flesh: x1
-* Armor: x0.8
-* Shield: x1
+Health | NVHM | TVHM+
+---|---|---
+Flesh | x1 | x1
+Armor | x1 | x1
+Shield | x0.8 | x0.8
 
 # Fire
 
-Damage Multipliers:
-* Flesh: x1.5
-* Armor: x0.4
-* Shield: x0.4
+Health | NVHM | TVHM+
+---|---|---
+Flesh | x1.5 | x1.5
+Armor | x0.4 | x0.4
+Shield | x0.4 | x0.4
 
 # Corrosive
 
-Damage Multipliers:
-* Flesh: x0.6
-* Armor: x1.5
-* Shield: x0.4
+Health | NVHM | TVHM+
+---|---|---
+Flesh | x0.6 | x0.6
+Armor | x1.5 | x1.5
+Shield | x0.4 | x0.4
 
 Corrosion Attributes:
 ```
-* Damage Resistance (Scale): -5%
+Damage Resistance (Scale): -5%
 ```
 
 Additional Notes:
@@ -46,16 +55,17 @@ Additional Notes:
 
 # Shock
 
-Damage Multipliers:
-* Flesh: x1
-* Armor: x1
-* Shield: x2
+Health | NVHM | TVHM+
+---|---|---
+Flesh | x1 | x1
+Armor | x1 | x1
+Shield | x2 | x2
 
 Electrocute Attributes:
 ```
-* Fire Rate (Scale): -100%
-* Movement Speed (Scale): -100%
-* Min Accuracy (Scale): +100%
+Fire Rate (Scale): -100%
+Movement Speed (Scale): -100%
+Min Accuracy (Scale): +100%
 ```
 
 Additional Notes:
@@ -63,17 +73,18 @@ Additional Notes:
 
 # Slag
 
-Damage Multipliers:
-* Flesh: x1
-* Armor: x1
-* Shield: x1
+Health | NVHM | TVHM+
+---|---|---
+Flesh | x1 | x1
+Armor | x1 | x1
+Shield | x1 | x1
 
 Slag Attributes:
 ```
-* Damage Resistance (Scale): -50% (-12.5% against Slag)
-* Movement Speed (Scale): -50%
-* Elemental Effect Chance Resistance (Scale): -100% (-25% against Slag)
-* Health Regen (Scale): -10000%
+Damage Resistance (Scale): -50% (-12.5% against Slag)
+Movement Speed (Scale): -50%
+Elemental Effect Chance Resistance (Scale): -100% (-25% against Slag)
+Health Regen (Scale): -10000%
 ```
 
 Additional Notes:
