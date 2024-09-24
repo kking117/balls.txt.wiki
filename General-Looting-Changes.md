@@ -1,6 +1,6 @@
 # Overview
 
-Many drop rates and loot pools have been modified to both streamline the game and reward the player for progressing or deliberately seeking out loot. The odds used in the unmodded game seem purposely low for player retention and shock value, which while this was a good idea at the time, it has become an increasingly poor choice and only serves to disrespect the player's time.
+Many drop rates and loot pools have been modified to both streamline the game and reward the player for progressing or deliberately seeking out loot. The odds used in the unmodded game seem purposely low for player retention and shock value, which while a good idea at the time, it has become increasingly annoying and only serves to disrespect the player's time.
 
 Generally the progression for good loot looks something like this:
 * NVHM to Early UVHM = Chests
