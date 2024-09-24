@@ -164,7 +164,7 @@ No changes.
 
 * Classed as a Light Launcher.
 
-## Torgue
+# Torgue
 
 Torgue Guns haven't been given any major changes a part from some class changes.
 Notable Changes Include:
