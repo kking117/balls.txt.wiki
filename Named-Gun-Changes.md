@@ -11,10 +11,13 @@ SMGs:
 
 Rifles:
 * [CHOPPER](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#chopper)
+* [Madhous!](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#madhous)
+* [Remakyr](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#remakyr)
 
 # Tenderbox
 Replaces: Tinderbox<br>
-Class: Pistol
+Class: Pistol<br>
+Rarity: Unique
 
 **Dedicated Loot Sources:**
 * Captain Flynt
@@ -38,7 +41,8 @@ Class: Pistol
 
 # Gub
 Replaces: Vanilla<br>
-Class: Pistol
+Class: Pistol<br>
+Rarity: Legendary
 
 **Dedicated Loot Sources:**
 * Laney White
@@ -86,7 +90,8 @@ Class: SMG
 
 # Slagga
 Replaces: Vanilla<br>
-Class: SMG
+Class: SMG<br>
+Rarity: Unique
 
 **Dedicated Loot Sources:**
 * Tector & Jimbo Hodunk
@@ -97,7 +102,8 @@ Class: SMG
 
 # Tattler
 Replaces: Vanilla<br>
-Class: SMG
+Class: SMG<br>
+Rarity: Seraph
 
 **Part Notes:**
 * Bladed
@@ -111,7 +117,8 @@ Class: SMG
 
 # CHOPPER
 Replaces: Vanilla<br>
-Class: Rifle
+Class: Rifle<br>
+Rarity: Unique
 
 **Dedicated Loot Sources:**
 * Dexiduous the Invincible
@@ -130,3 +137,42 @@ Class: Rifle
 * Doubled Clip Size.
 
 > Mainly made the cost per shot match the amount of bullets fired. Biggest buff is that it's actually obtainable.
+
+# Madhous!
+Replaces: Vanilla<br>
+Class: Rifle<br>
+Rarity: Legendary
+
+**Dedicated Loot Sources:**
+* Mad Dog
+* Mad Mike
+
+**Firing Mode:**
+* Projectile Speed has been doubled.
+
+**Attribute Changes:**
+* Fires two projectiles per shot.
+* Damage reduced. (+100% -> -20%) 
+
+> Makes it follow an "accuracy by volume" theme, overall damage was reduced because Bandit Rifles had their damage buffed.
+
+
+# Remakyr
+Replaces: Peak Opener<br>
+Class: Rifle<br>
+Rarity: Effervescent
+
+**Dedicated Loot Sources:**
+* Haderax the Invincible
+
+**Firing Mode:**
+* Fires three Holopoint E-Tech shots, that explode for 80% Grenade splash.
+* One shot always goes straight.
+* The other two shots split evenly at the sides.
+* Follows a pattern where the two shots come out wider with each shot before resetting.
+
+**Attributes:**
+* Stats are similar to an E-Tech Holopoint.
+* Has slightly less damage but fires 3 shots for 3 ammo, for an overall higher damage per second and per ammo.
+
+> Made sure that every manufacturer has an Effervescent Gun. This addresses the Peak Opener being fairly unoriginal and the Madhous! leaving a spot for a less gimmicky Bandit Rifle to fill.
