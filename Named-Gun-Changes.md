@@ -14,9 +14,14 @@ Rifles:
 * [Madhous!](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#madhous)
 * [Remakyr](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#remakyr)
 
+Launchers:
+* [Roaster](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roaster)
+* [Badaboom](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#badaboom)
+
 # Tenderbox
 Replaces: Tinderbox<br>
 Class: Pistol<br>
+Manufacturer: Bandit<br>
 Rarity: Unique
 
 **Dedicated Loot Sources:**
@@ -42,6 +47,7 @@ Rarity: Unique
 # Gub
 Replaces: Vanilla<br>
 Class: Pistol<br>
+Manufacturer: Bandit<br>
 Rarity: Legendary
 
 **Dedicated Loot Sources:**
@@ -54,7 +60,9 @@ Rarity: Legendary
 
 # Bone Shredder
 Replaces: Vanilla<br>
-Class: SMG
+Class: SMG<br>
+Manufacturer: Bandit<br>
+Rarity: Unique
 
 **Dedicated Loot Sources:**
 * Bone Head
@@ -72,7 +80,9 @@ Class: SMG
 
 # Orc
 Replaces: Vanilla<br>
-Class: SMG
+Class: SMG<br>
+Manufacturer: Bandit<br>
+Rarity: Unique
 
 **Dedicated Loot Sources:**
 * Warlord Slog
@@ -91,7 +101,8 @@ Class: SMG
 # Slagga
 Replaces: Vanilla<br>
 Class: SMG<br>
-Rarity: Unique
+Manufacturer: Bandit<br>
+Rarity: Legendary
 
 **Dedicated Loot Sources:**
 * Tector & Jimbo Hodunk
@@ -103,6 +114,7 @@ Rarity: Unique
 # Tattler
 Replaces: Vanilla<br>
 Class: SMG<br>
+Manufacturer: Bandit<br>
 Rarity: Seraph
 
 **Part Notes:**
@@ -110,14 +122,15 @@ Rarity: Seraph
 
 **Dedicated Loot Sources:**
 * Oasis Seraph Vendor
-* Hyperius The Invincible
-* Master Gee The Invincible
+* Hyperius the Invincible
+* Master Gee the Invincible
 
 > Unchanged, may change in the future.
 
 # CHOPPER
 Replaces: Vanilla<br>
 Class: Rifle<br>
+Manufacturer: Bandit<br>
 Rarity: Unique
 
 **Dedicated Loot Sources:**
@@ -141,6 +154,7 @@ Rarity: Unique
 # Madhous!
 Replaces: Vanilla<br>
 Class: Rifle<br>
+Manufacturer: Bandit<br>
 Rarity: Legendary
 
 **Dedicated Loot Sources:**
@@ -156,10 +170,10 @@ Rarity: Legendary
 
 > Makes it follow an "accuracy by volume" theme, overall damage was reduced because Bandit Rifles had their damage buffed.
 
-
 # Remakyr
 Replaces: Peak Opener<br>
 Class: Rifle<br>
+Manufacturer: Bandit<br>
 Rarity: Effervescent
 
 **Dedicated Loot Sources:**
@@ -176,3 +190,41 @@ Rarity: Effervescent
 * Has slightly less damage but fires 3 shots for 3 ammo, for an overall higher damage per second and per ammo.
 
 > Made sure that every manufacturer has an Effervescent Gun. This addresses the Peak Opener being fairly unoriginal and the Madhous! leaving a spot for a less gimmicky Bandit Rifle to fill.
+
+# Roaster
+Replaces: Vanilla<br>
+Class: Launcher<br>
+Manufacturer: Bandit<br>
+Rarity: Unique
+
+**Dedicated Loot Sources:**
+* Smash Head
+* Note for Self-Person
+
+**Firing Mode:**
+* Shares its firing mode with Maliwan Launchers.
+
+**Part Notes:**
+* Uses a Blue Bandit Body.
+
+**Attributes Changes:**
+* Reduced ammo per shot. (2 -> 1)
+* Reduced projectile count. (3 -> 1)
+* Damage increased.
+* Greatly increased elemental effect damage and chance.
+
+> An absolute joke of a named gun. It now does what it was intended and can even keep up with E-Tech Launchers.
+
+# Badaboom
+Replaces: Vanilla<br>
+Class: Launcher<br>
+Manufacturer: Bandit<br>
+Rarity: Legendary
+
+**Dedicated Loot Sources:**
+* King Mong
+
+**Attributes Changes:**
+* Increased spread.
+
+> A subtle nerf, the increased spread means smaller targets are more likely to avoid damage and it requires you to get closer for full value.
