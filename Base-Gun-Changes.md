@@ -143,3 +143,23 @@ No changes.
 ## Launchers
 
 * Counts as a Heavy launcher, gaining increased damage and ammo per shot cost.
+
+# Tediore
+
+Tediore Guns haven't been given any major changes, mostly special gear has been changed.
+
+## Pistols
+
+No changes.
+
+## SMGs
+
+No changes.
+
+## Shotguns
+
+No changes.
+
+## Launchers
+
+* Counts as a Light Launcher.
