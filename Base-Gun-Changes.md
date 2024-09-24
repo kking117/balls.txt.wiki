@@ -67,3 +67,29 @@ Notable changes include:
 ## Snipers
 
 * Standard burst count of 2.
+
+# Hyperion
+
+Hyperion Guns haven't been given any major changes, mostly special gear has been changed.
+
+## Pistols
+
+No changes.
+
+## SMGs
+
+No changes.
+
+## Shotguns
+
+* Clip Size increased.
+
+> Hyperion Shotguns feel the closest to an automatic shotgun, so the clip size was bumped up for it.
+
+## Snipers
+
+* Fire Rate increased.
+* Stablises faster during ADS.
+* Spread reduced further during ADS.
+
+> Boosting fire rate really helps with their damage output and inverse recoil.
