@@ -23,6 +23,8 @@ Snipers | 1.5 | 1.875
 Light Launchers | 1.5 | N/A
 Heavy Launchers | 3 | 3.75
 
+> While considered a Heavy Launcher, Bandit Launchers use the Light Launcher value since they fire more projectiles.
+
 # Non-Elemental
 
 Health | NVHM | TVHM+
