@@ -140,7 +140,7 @@ Previously a gun like the Rubi would give x0.12 of all damage dealt as healing. 
 The exact formula is: Healing = 0.95 ^ Game Stage<br>
 The lowest it can go is: x0.02
 
-If you still don't understand here's how life steal on most Moxxi weapons will look at certain points:
+If you still don't understand here's how life steal on most Moxxi guns will look at certain points:
 Level | Life Steal
 ---|---|
 1 | x0.95
