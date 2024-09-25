@@ -2,6 +2,7 @@
 Pistols
 * [Tenderbox](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#tenderbox)
 * [Gub](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#gub)
+* [Perfection](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#perfection)
 
 SMGs
 * [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#bone-shredder)
@@ -69,6 +70,25 @@ Rarity: Legendary
 * Reduced damage slightly.
 
 > Damage was slightly reduced, but we increased the base damage of Bandit Pistols so it evens out.
+
+# Perfection
+Replaces: Fire Drill<br>
+Class: Pistol<br>
+Manufacturer: Jakobs<br>
+Rarity: Effervescent
+
+**Dedicated Loot Sources:**
+* Lt. Angvar
+
+**Firing Mode:**
+* Shares its firing mode with E-Tech Railers.
+
+**Attributes:**
+* Critical Hit Damage increased.
+* Accuracy, Spread and Recoil are greatly reduced.
+* Fires fully automatically.
+
+> Fire Drill is unused, even still a fire Infinity isn't that original plus Jakobs has no Effervescents.
 
 # Bone Shredder
 Replaces: Vanilla<br>
