@@ -138,16 +138,15 @@ A select few guns in the game provide the Player with life steal while being hel
 
 Previously a gun like the Rubi would give x0.12 of all damage dealt as healing. Now it scales with your Game Stage.<br>
 The exact formula is: Healing = 0.95 ^ Game Stage<br>
-The lowest it can go is: x0.02
+The lowest it can go is: x0.025
 
 If you still don't understand here's how life steal on most Moxxi guns will look at certain points:
 Level | Life Steal
 ---|---|
 1 | x0.95
-30 | x0.214
+30 | x0.2146
 50 | x0.0769
-61 | x0.0437
-72 | x0.0248
-77+ | x0.02
+61 | x0.0438
+72+ | x0.025
 
 This all applies only to guns with life steal. Transfusion trails, Relics and Skills are not affected by this.
