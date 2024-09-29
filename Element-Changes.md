@@ -31,7 +31,7 @@ Heavy Launchers | 1.8
 
 This partially mimics how elemental procs from BL1 worked, except these don't use the gun's card damage it instead uses its own base damage. This is to avoid elemental effect damage varying wildly between gun setups and to bridge the gap between BL1 and BL2 mechanics.
 
-Elemental effect damage also has two multipliers, one based on its elemental type and the other is based on the target's maximum health.
+Elemental effect damage also has two multipliers, one based on its elemental type:
 
 Element | Damage Multiplier
 ---|---
@@ -41,12 +41,12 @@ Electrocute | x2.5
 
 > BL1 also does this for elemental procs so we're doing it here, in effect this just means all Elemental Effects deal the same amount of damage just over different times.
 
-Enemies take additional damage from elemental effect based on their total base health (health + shields).<br>
+The second is based on the enemy's total base health (health + shields).<br>
 The exact formula is: 0.8 + (0.1 x (Base Health + Base Shields)<br>
 Lowest multiplier is: x1 at 2 total base health.<br>
 Highest multiplier is: x5 at 42 total base health.
 
-Enemy | Base Health | Damage Multiplier
+Enemy | Total Base Health | Damage Multiplier
 ---|---|---
 Saturn | x81 | x5 (x8.9 without cap)
 Badass Psycho | 16 | x2.4
