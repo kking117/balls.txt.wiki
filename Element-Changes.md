@@ -29,7 +29,7 @@ Heavy Launchers | 1.8
 * Maliwan guns further multiply this value by x1.25.
 * While considered a Heavy Launcher, Bandit Launchers use the Light Launcher value since they fire more projectiles.
 
-This partially mimics how elemental procs from BL1 worked, except these don't use the gun's card damage it instead uses its own base damage. This is to avoid elemental effect damage varying wildly between gun setups and to bridge the gap between BL1 and BL2 mechanics.
+> This partially mimics how elemental procs from BL1 worked, except these don't use the gun's card damage it instead uses its own base damage. This is to avoid elemental effect damage varying wildly between gun setups and to bridge the gap between BL1 and BL2 mechanics.
 
 Elemental effect damage also has two multipliers, one based on its elemental type:
 
