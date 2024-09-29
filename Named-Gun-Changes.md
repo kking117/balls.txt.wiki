@@ -8,6 +8,7 @@ SMGs
 * [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#bone-shredder)
 * [Orc](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#orc)
 * [Slagga](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#slagga)
+* [Hellfire](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#hellfire)
 * [Tattler](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#tattler)
 
 Rifles
@@ -26,6 +27,7 @@ Snipers
 * [Gearbox Sniper](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#gearbox-sniper)
 * [Fremington's Edge](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#fremingtons-edge)
 * [Invader](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#invader)
+* [Volcano](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#volcano)
 
 Launchers
 * [Roaster](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roaster)
@@ -144,6 +146,28 @@ Rarity: Legendary
 * Sorcerer's Daughter
 
 > Unchanged, and likely to stay that way.
+
+# Hellfire
+Replaces: Vanilla<br>
+Class: SMG<br>
+Manufacturer: Maliwan<br>
+Rarity: Legendary
+
+**Dedicated Loot Sources:**
+* Scorch
+
+**Firing Mode:**
+* Bullet deals Corrosive damage, splash deals listed element.
+* Bullet explodes for 60% Grenade splash. (50% Grenade splash before)
+* Splash radius increased to match Plasma Casters.
+* Splash will always ignite the target if it can be.
+
+**Attribute Changes:**
+* Fire rate increased, damage increases removed.
+* Spread and accuracy increased.
+* Elemental Effect Damage increased to match E-Techs.
+
+> The Hellfire hasn't been the same since BL1, mainly because elemental effect is much weaker in later games but also because damage types have been balanced more and fire is less dominant. This change allows it to shred through lesser enemies even with armor. Also Corrosive may not seem fitting but it gives the illusion that it causes green flames which could be seen as "hellfire".
 
 # Tattler
 Replaces: Vanilla<br>
@@ -388,6 +412,27 @@ Rarity: Legendary
 * Max Inaccuracy reduced.
 
 > Trust me it needed every single buff here, it takes so much and gives little in return. A White Droog can probably match its performance.
+
+# Volcano
+Replaces: Vanilla<br>
+Class: Sniper<br>
+Manufacturer: Maliwan<br>
+Rarity: Legendary
+
+**Dedicated Loot Sources:**
+* The Warrior
+* Geary
+
+**Firing Mode:**
+* Bullet explodes for 100% Rocket splash. (80% Grenade splash before)
+* Splash radius increased.
+
+**Attribute Changes:**
+* Damage increased and fire rate reduced, to match the Storm.
+* Greatly increased elemental effect chance.
+* Increased elemental effect damage.
+
+> It's only niche is being a Sniper with decent splash which is a bit counterintuitive to the Sniper archetype, so we've doubled down on what makes splash strong. Also improved its power overall since element locked guns should be fairly potent to make up for their lack of flexibility.
 
 # Roaster
 Replaces: Vanilla<br>
