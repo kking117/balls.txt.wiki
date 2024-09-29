@@ -5,7 +5,7 @@ This is balls.txt a WIP BLCMM mod for Borderlands 2. It is currently not availab
 This briefly explains a few terms used in this Wiki and sometimes by the mod itself to better clarify how things work.
 
 **Rifle**<br>
-Used to refer to the Assault Rifle class of guns.
+Used to refer to the Assault Rifle or Combat Rifle class of guns.
 
 **Sniper**<br>
 Used to refer to the Sniper Rifle class of guns.
@@ -37,7 +37,7 @@ Used to mention Grenade and Rocket damage, some skills and items boost "Splash D
 
 Ultimately what this mod sets out to achieve is:
 * Streamlined progression to support repeated playthroughs.
-* Overhaul Elemental Effect to be viable in TVHM+.
+* Overhaul Elemental Effect to be viable against the average enemy in TVHM+.
 * Expanding counterplay on problematic enemies.
 * Tone down enemy damage in the late game so defensive builds can thrive beyond life steal.
 * Tone down Player strength in the late game to be more grounded and closer to BL1.
