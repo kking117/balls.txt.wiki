@@ -54,7 +54,7 @@ Adult Bullymong | 7 | x1.5
 GUN Loader | 5 | x1.3
 Psycho | 2 | x1
 
-> Enemies in BL1 seemingly take elemental effect damage damage based on their health, the exact formula I don't know. This is done so that Elemental Effect Damage feels similar to BL1 and also scales well.
+> Enemies in BL1 seemingly take elemental effect damage based on their health, the exact formula I don't know. This is done so that Elemental Effect Damage feels similar to BL1 and also scales well.
 
 Lastly these two changes do not apply to damage the player takes, elemental effect is already incredibly dangerous to the player we don't need more outliers.
 
