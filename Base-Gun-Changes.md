@@ -160,7 +160,7 @@ Notable Changes Include:
 
 * Classed as a Revolver, gaining increased damage.
 
-> Didn't actually get the ammo per shot cost increase, since they always felt a bit lacking even with splash.
+> Didn't actually get the ammo per shot cost increase, since they always felt a bit lacking even with splash. Even with this they have lower base damage than Jakobs and Torgue which are two other types that are classed as Revolvers.
 
 ## SMGs
 
