@@ -37,7 +37,7 @@ Used to mention Grenade and Rocket damage, some skills and items boost "Splash D
 
 Ultimately what this mod sets out to achieve is:
 * Streamlined progression to support repeated playthroughs.
-* Overhaul Elemental Effect to be viable against the average enemy in TVHM+.
+* Overhaul Elemental Effect to be viable and relevant against the average enemy in TVHM+.
 * Expanding counterplay on problematic enemies.
 * Tone down enemy damage in the late game so defensive builds can thrive beyond life steal.
 * Tone down Player strength in the late game to be more grounded and closer to BL1.
