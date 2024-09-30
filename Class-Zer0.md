@@ -183,11 +183,11 @@
 ## T3 - Like the Wind
 **Type:** Standard<br>
 
-* Active only when sprinting.
-* Increases movement speed by +7% per point.
-* Increases damage resistance by +10% per point.
-* Has a 100% chance to deflect bullets.
-* Tree position swapped with Backstab.
+**Description:**<br>
+While **sprinting** you gain increased **Movement Speed**, **Damage Resistance** and also **deflect enemy bullets**.
+
+* Movement Speed: +7% per point
+* Damage Reduction: +10% per point
 
 > Like the Wind's original effect was boring and very low impact, this change allows melee Zer0 to close the gap or even escape in situations that are usually unfavorable. Also swapped spots with Backstab so it's more available for other builds.
 
@@ -214,5 +214,9 @@
 
 ## T6 - Many Must Fall
 **Type:** Capstone/Action Skill Augmentation<br>
+
+**Description:**<br>
+**Action Skill Augment**<br>
+**Killing an enemy** with a **melee attack** while **Decepti0n** is active causes you to deploy another holographic decoy, re-stealth, and adds time to **Decepti0n's** duration. This can be done multiple times in succession.
 
 * Unchanged
