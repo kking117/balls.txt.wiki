@@ -30,7 +30,7 @@ Launchers have been rebalanced to be closer to BL1 and BL3. Key changes include:
 
 # Bandit
 
-Bandit Guns have had their gimmick expanded since it is lacking in both usefulness and personality.<br>
+Bandit Guns have had their gimmick expanded since it lacks both usefulness and personality.<br>
 Notable changes include:
 * Launchers are classed as a Heavy Launcher, gaining increased damage and ammo consumption.
 * Guns can fire twice randomly or instead get increased projectile counts.
