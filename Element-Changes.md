@@ -68,8 +68,8 @@ Flesh | x1
 Armor | x0.8
 Shield | x1
 
-Additional Notes:
-* Guns without elemental capacitors gain an extra +100% Critical Hit Damage (PreAdd).
+**Additional Notes:**
+* Guns without elemental capacitors gain an extra +100% Critical Hit Damage.
 
 # Explosive
 
@@ -95,13 +95,8 @@ Flesh | x0.6
 Armor | x1.5
 Shield | x0.4
 
-Corrosion Attributes:
-```
-Damage Resistance (Scale): -5%
-```
-
-Additional Notes:
-* Corrosion can stack, which means its attributes can as well.
+**Corrosion Attributes:**
+* Damage Resistance: -5% per stack
 
 # Shock
 
@@ -111,30 +106,26 @@ Flesh | x1
 Armor | x1
 Shield | x2
 
-Electrocute Attributes:
-```
-Fire Rate (Scale): -100%
-Movement Speed (Scale): -100%
-Min Accuracy (Scale): +100%
-```
+**Electrocute Attributes:**
+* Fire Rate: -100%
+* Movement Speed: -100%
+* Accuracy: -100%
 
 # Slag
 
 Health | Damage
----|---|---
+---|---|
 Flesh | x1
 Armor | x1
 Shield | x1
 
-Slag Attributes:
-```
-Damage Resistance (Scale): -50% (-12.5% against Slag)
-Movement Speed (Scale): -50%
-Elemental Effect Chance Resistance (Scale): -100% (-25% against Slag)
-Health Regen (Scale): -10000%
-```
+**Slag Attributes:**
+* Damage Resistance: -50% (-12.5% against Slag)
+* Movement Speed: -50%
+* Elemental Effect Chance Resistance: -100% (-25% against Slag)
+* Health Regen: -10000%
 
-Additional Notes:
+**Additional Notes:**
 * Slag lasts 12 seconds instead of 8.
 * Slag does not gain any extra benefit in UVHM, to be consistent with other elemental changes.
 * Damage against slagged targets is not affected by player count, but duration still is.
