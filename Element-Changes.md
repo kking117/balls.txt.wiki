@@ -62,38 +62,38 @@ Lastly these two changes do not apply to damage the player takes, elemental effe
 
 # Non-Elemental
 
-Health | NVHM | TVHM+
----|---|---
-Flesh | x1 | x1
-Armor | x0.8 | x0.8
-Shield | x1 | x1
+Health | Damage
+---|---|
+Flesh | x1
+Armor | x0.8
+Shield | x1
 
 Additional Notes:
 * Guns without elemental capacitors gain an extra +100% Critical Hit Damage (PreAdd).
 
 # Explosive
 
-Health | NVHM | TVHM+
----|---|---
-Flesh | x1 | x1
-Armor | x1 | x1
-Shield | x0.8 | x0.8
+Health | Damage
+---|---|
+Flesh | x1
+Armor | x1
+Shield | x0.8
 
 # Fire
 
-Health | NVHM | TVHM+
----|---|---
-Flesh | x1.5 | x1.5
-Armor | x0.4 | x0.4
-Shield | x0.4 | x0.4
+Health | Damage
+---|---|
+Flesh | x1.5
+Armor | x0.4
+Shield | x0.4
 
 # Corrosive
 
-Health | NVHM | TVHM+
----|---|---
-Flesh | x0.6 | x0.6
-Armor | x1.5 | x1.5
-Shield | x0.4 | x0.4
+Health | Damage
+---|---|
+Flesh | x0.6
+Armor | x1.5
+Shield | x0.4
 
 Corrosion Attributes:
 ```
@@ -105,11 +105,11 @@ Additional Notes:
 
 # Shock
 
-Health | NVHM | TVHM+
+Health | Damage
 ---|---|---
-Flesh | x1 | x1
-Armor | x1 | x1
-Shield | x2 | x2
+Flesh | x1
+Armor | x1
+Shield | x2
 
 Electrocute Attributes:
 ```
@@ -120,11 +120,11 @@ Min Accuracy (Scale): +100%
 
 # Slag
 
-Health | NVHM | TVHM+
+Health | Damage
 ---|---|---
-Flesh | x1 | x1
-Armor | x1 | x1
-Shield | x1 | x1
+Flesh | x1
+Armor | x1
+Shield | x1
 
 Slag Attributes:
 ```
