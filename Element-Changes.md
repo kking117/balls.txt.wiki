@@ -101,7 +101,7 @@ Shield | x0.4
 # Shock
 
 Health | Damage
----|---|---
+---|---|
 Flesh | x1
 Armor | x1
 Shield | x2
