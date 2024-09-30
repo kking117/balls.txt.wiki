@@ -226,6 +226,8 @@ Vladof Guns haven't been given any major changes.
 
 No changes.
 
+## Rifles
+
 * Fire Rate increased.
 
 ## Snipers
