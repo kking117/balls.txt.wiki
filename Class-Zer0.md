@@ -95,7 +95,7 @@
 * Increases shield regen by +0.7%/s per point.
 * Increases Skill cooldown rate by +5% per point.
 
-> Moved here since it's not good for melee. Greatly increased the Skill Cooldown Rate bonus to enable chaining Deception and because the skill was is hard to take with the ones around it.
+> Moved here since it's not good for melee. Greatly increased the Skill Cooldown Rate bonus to enable chaining Deception and because it's hard to take with the other great skills around it.
 
 ## T2 - Ambush
 **Type:** Standard<br>
