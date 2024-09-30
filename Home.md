@@ -33,11 +33,15 @@ A term used for when any applicable loot source successfully rolls to drop an it
 **Splash Damage**<br>
 Used to mention Grenade and Rocket damage, some skills and items boost "Splash Damage", meaning it boosts these two damage types.
 
+**Total Health**<br>
+Refers to a player or enemy's combined health and shield stats.
+
 # Goal of the Mod
 
 Ultimately what this mod sets out to achieve is:
 * Streamlined progression to support repeated playthroughs.
-* Overhaul Elemental Effect to be viable and relevant against the average enemy in TVHM+.
+* Overhaul elemental effect to be viable and relevant against the average enemy in TVHM+.
 * Expanding counterplay on problematic enemies.
 * Tone down enemy damage in the late game so defensive builds can thrive beyond life steal.
-* Tone down Player strength in the late game to be more grounded and closer to BL1.
+* Tone down Player strength (outside of class mods) in the late game to be more grounded and closer to BL1.
+* Make Raid Bosses easier.
