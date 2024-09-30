@@ -92,10 +92,10 @@
 ## T2 - Grim
 **Type:** Kill Skill<br>
 
-* Increases shield regen by +7%/s per point.
+* Increases shield regen by +0.7%/s per point.
 * Increases Skill cooldown rate by +5% per point.
 
-> Moved here since it's not good for melee, also increases skill cooldown rate for a small bonus and to allow for some chaining of Decepti0n.
+> Moved here since it's not good for melee. Greatly increased the Skill Cooldown Rate bonus to enable chaining Deception and because the skill was is hard to take with the ones around it.
 
 ## T2 - Ambush
 **Type:** Standard<br>
@@ -178,12 +178,18 @@
 ## T3 - F0llowthr0ugh
 **Type:** Kill Skill<br>
 
-* Unchanged
+* Melee damage bonus increased to +8% per point to match the gun damage bonus.
 
-## T3 - Backstab
+## T3 - Like the Wind
 **Type:** Standard<br>
 
-* Unchanged
+* Active only when sprinting.
+* Increases movement speed by +7% per point.
+* Increases damage resistance by +10% per point.
+* Has a 100% chance to deflect bullets.
+* Tree position swapped with Backstab.
+
+> Like the Wind's original effect was boring and very low impact, this change allows melee Zer0 to close the gap or even escape in situations that are usually unfavorable. Also swapped spots with Backstab so it's more available for other builds.
 
 ## T3 - Execute
 **Type:** Melee Override<br>
@@ -199,16 +205,12 @@
 
 > Since it's mainly useful for mobbing we're making it even more impactful in those situations by enabling chain kills.
 
-## T5 - Like the Wind
+## T5 - Backstab
 **Type:** Standard<br>
 
-* Active only when sprinting.
-* Increases movement speed by +7% per point.
-* Increases damage resistance by +10% per point.
-* Has a 100% chance to deflect bullets.
+* Tree position swapped with Like the Wind.
 
-> Like the Wind's original effect was boring and very low impact, this change allows melee Zer0 to close the gap or even escape in situations that are usually unfavorable.
-
+> If you've gone down this far in the Bloodshed tree, chances are you'll actually need this.
 
 ## T6 - Many Must Fall
 **Type:** Capstone/Action Skill Augmentation<br>
