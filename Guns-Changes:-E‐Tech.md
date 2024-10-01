@@ -132,6 +132,19 @@ Rather than listing what's different I'll list what it has.
 **Manufacturer Changes:**<br>
 * Torgue gets an additional +2 projectile count.
 
+# Snipers
+
+## Railer
+
+**Firing Mode Notes:**<br>
+* Fires a piercing rail.
+
+**Attribute Changes:**<br>
+None
+
+**Manufacturer Changes:**<br>
+* Maliwan gets an additional +40% Damage.
+
 # Launchers
 
 ## Destroyer
