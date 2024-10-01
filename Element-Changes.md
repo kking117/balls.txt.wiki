@@ -14,17 +14,17 @@ Shield | x0.75 | x0.4
 
 The way the elemental effect damage (damage over time or DoT) works has been changed to be closer to BL1. First of all the elemental effect damage of guns differ based on their type:
 
-Gun | Base Elemental Effect Damage
----|---|
-Vanilla | 1
-Pistols | 0.8
-Revolvers | 1.2
-SMGs | 0.8
-Rifles | 0.8
-Shotguns | 0.8
-Snipers | 1.2
-Light Launchers | 1.2
-Heavy Launchers | 1.8
+Gun | Vanilla | Modded
+---|---|---|
+Pistols | 1 | 0.8
+Revolvers | 1 | 1.2
+SMGs | 1 | 0.8
+Rifles | 1 | 0.8
+Shotguns | 1 | 0.8
+Snipers | 1 | 1.2
+Light Launchers | 1 | 1.2
+Heavy Launchers | 1 | 1.8
+Grenades | 2.5 | 1.5625
 
 * Maliwan guns further multiply this value by x1.25.
 * While considered a Heavy Launcher, Bandit Launchers use the Light Launcher value since they fire more projectiles.
@@ -39,7 +39,7 @@ Burn | x1
 Corrode | x0.625
 Electrocute | x2.5
 
-> BL1 also does this for elemental procs so we're doing it here, in effect this just means all elemental effects deal the same amount of damage just over different times.
+> BL1 also does something similar to this. In the case of these numbers it just means that all elemental effects deal the same amount of damage over their duration.
 
 The second is based on the enemy's total base health (health + shields).<br>
 The exact formula is: 0.8 + (0.1 x (Base Health + Base Shields))<br>
@@ -54,11 +54,11 @@ Adult Bullymong | 7 | x1.5
 GUN Loader | 5 | x1.3
 Psycho | 2 | x1
 
-> Enemies in BL1 seemingly take elemental effect damage based on their health, the exact formula I don't know. This is done so that elemental effect damage feels similar to BL1 and also scales well.
+> Enemies in BL1 seemingly take elemental effect damage based on their health, the exact formula I don't know. This has been copied to an extent so that elemental effect damage feels similar to BL1 and also scales nicely on its own.
 
 Lastly these two changes do not apply to damage the player takes, elemental effect is already volatile towards players.
 
-> The intent of all of these changes is to make elemental effect damage feel relevant at all stages of the game, while not requiring excessive investment to be viable. This makes it a piece of a build rather than the entire build which allows for flexibility when you inevitably encounter an enemy that is immune to elemental effect.
+> The intent of all of these changes is to make elemental effect damage feel relevant at all stages of the game, while not requiring excessive investment to be viable. This makes it a piece of a build rather than the entirety which allows for flexibility when you inevitably encounter an enemy that is immune to elemental effect.
 
 # Non-Elemental
 
