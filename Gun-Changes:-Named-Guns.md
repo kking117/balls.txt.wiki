@@ -1,37 +1,37 @@
 # Contents
 Pistols
-* [Tenderbox](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#tenderbox)
-* [Gub](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#gub)
-* [Perfection](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#perfection)
+* [Tenderbox](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#tenderbox)
+* [Gub](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#gub)
+* [Perfection](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#perfection)
 
 SMGs
-* [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#bone-shredder)
-* [Orc](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#orc)
-* [Slagga](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#slagga)
-* [Hellfire](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#hellfire)
-* [Tattler](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#tattler)
+* [Bone Shredder](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#bone-shredder)
+* [Orc](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#orc)
+* [Slagga](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#slagga)
+* [Hellfire](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#hellfire)
+* [Tattler](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#tattler)
 
 Rifles
-* [CHOPPER](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#chopper)
-* [Madhous!](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#madhous)
-* [Remakyr](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#remakyr)
+* [CHOPPER](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#chopper)
+* [Madhous!](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#madhous)
+* [Remakyr](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#remakyr)
 
 Shotguns
-* [Thre Dog](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#thre-dog)
-* [RokSalt](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roksalt)
-* [Jolly Roger](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#jolly-roger)
-* [Sledge's Shotgun](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#sledges-shotgun)
-* [Teeth of Terramorphous](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#teeth-of-terramorphous)
+* [Thre Dog](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#thre-dog)
+* [RokSalt](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#roksalt)
+* [Jolly Roger](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#jolly-roger)
+* [Sledge's Shotgun](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#sledges-shotgun)
+* [Teeth of Terramorphous](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#teeth-of-terramorphous)
 
 Snipers
-* [Gearbox Sniper](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#gearbox-sniper)
-* [Fremington's Edge](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#fremingtons-edge)
-* [Invader](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#invader)
-* [Volcano](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#volcano)
+* [Gearbox Sniper](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#gearbox-sniper)
+* [Fremington's Edge](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#fremingtons-edge)
+* [Invader](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#invader)
+* [Volcano](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#volcano)
 
 Launchers
-* [Roaster](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#roaster)
-* [Badaboom](https://github.com/kking117/balls.txt/wiki/Named-Gun-Changes/#badaboom)
+* [Roaster](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#roaster)
+* [Badaboom](https://github.com/kking117/balls.txt/wiki/Gun-Changes%3A-Named-Guns/#badaboom)
 
 # Tenderbox
 Replaces: Tinderbox<br>
