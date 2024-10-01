@@ -114,15 +114,23 @@ None
 * Fires globs that bounce against surfaces and enemies.
 * Globs explode on bounce for 100% Rocket splash.
 
-**Attribute Changes:**<br>
-* Gets -3 projectile count.
-* Gets +200% Damage instead of +80%, because it cannot crit normally and it has reduced projectile count.
-* Gets +160% Elemental Effect Chance instead of +80%, because it has reduced projectile count.
-* Doesn't get Min Accuracy and Spread improvements.
-* Max Inaccuracy and Recoil improvements reduced.
+Rather than listing what's different I'll list what it has.
+
+**Attributes**<br>
+* +3 Ammo Cost
+* -2 Projectiles
+* +300% Damage
+* +80% Clip Size
+* -36% Fire Rate
+* +80% Elemental Effect Damage
+* +120% Elemental Effect Chance
+* -20% Accuracy
+* +20% Spread
+* +20% Max Inaccuracy
+* +20% Recoil
 
 **Manufacturer Changes:**<br>
-* Torgue gets an additional +3 projectile count.
+* Torgue gets an additional +2 projectile count.
 
 # Launchers
 
@@ -130,7 +138,7 @@ None
 
 **Firing Mode Notes:**<br>
 * Fires a piercing rail that explodes for an additional 80% Rocket splash.
-* Rails are bullets that can crit.
+* Rails deal bullet damage and can crit.
 
 **Attribute Changes:**<br>
 None
