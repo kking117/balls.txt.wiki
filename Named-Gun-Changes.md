@@ -162,8 +162,8 @@ Rarity: Legendary
 * Splash will always ignite the target if it can be.
 
 **Attribute Changes:**
-* Fire rate increased, damage increases removed.
-* Spread and accuracy increased.
+* Fire rate increased, damage increase removed.
+* Spread and accuracy improved.
 * Elemental Effect Damage increased to match E-Techs.
 
 > Splash was adjusted to be similar to its BL1 version and with the elemental effect damage changes it's very close to the original version.
