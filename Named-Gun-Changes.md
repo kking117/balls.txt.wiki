@@ -157,7 +157,6 @@ Rarity: Legendary
 * Scorch
 
 **Firing Mode:**
-* Bullet deals Corrosive damage, splash deals listed element.
 * Bullet explodes for 60% Grenade splash. (50% Grenade splash before)
 * Splash radius increased to match Plasma Casters.
 * Splash will always ignite the target if it can be.
@@ -167,7 +166,7 @@ Rarity: Legendary
 * Spread and accuracy increased.
 * Elemental Effect Damage increased to match E-Techs.
 
-> The Hellfire hasn't been the same since BL1, mainly because elemental effect is much weaker in later games but also because damage types have been balanced more and fire is less dominant. This change allows it to shred through lesser enemies even with armor. Also Corrosive may not seem fitting but it gives the illusion that it causes green flames which could be seen as "hellfire".
+> Splash was adjusted to be similar to its BL1 version and with the elemental effect damage changes it's very close to the original version.
 
 # Tattler
 Replaces: Vanilla<br>
