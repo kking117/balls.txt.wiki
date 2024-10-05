@@ -1,3 +1,35 @@
+# Skill Tree Layouts
+
+**Sniping**<br>
+Tier | Left Skill | Middle Skill | Right Skill
+---|---|---|---|
+1 | Headsh0t | | Precisi0n
+2 | Killer | | Balance
+3 | 0ne Sh0t 0ne Kill | B0re | Vel0city
+4 | | Kill C0nfirmed |
+5 | | At 0ne with the Gun |
+6 | | Critical Ascensi0n |
+
+**Cunning**<br>
+Tier | Left Skill | Middle Skill | Right Skill
+---|---|---|---|
+1 | Fast Hands | | C0unter Strike
+2 | Grim | | Ambush
+3 | Rising Sh0t | Death Mark | Unf0rseen
+4 | | Innervate |
+5 | | Tw0 Fang |
+6 | | Death Bl0ss0m |
+
+**Bloodshed**<br>
+Tier | Left Skill | Middle Skill | Right Skill
+---|---|---|---|
+1 | Killing Bl0w | | Ir0n Hand
+2 | Fearless | | Be Like Water
+3 | F0ll0w Thr0ugh | Execute | Like the Wind
+4 | | Resurgence |
+5 | | Backstab |
+6 | | Many Must Fall |
+
 # Decepti0n
 
 * Crit Spots are always visible as if you had B0re.
@@ -175,7 +207,7 @@
 
 > Still incredibly niche but should be more impactful when it does get use.
 
-## T3 - F0llowthr0ugh
+## T3 - F0ll0wthr0ugh
 **Type:** Kill Skill<br>
 
 * Melee damage bonus increased to +8% per point to match the gun damage bonus.
