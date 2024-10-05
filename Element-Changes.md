@@ -39,7 +39,7 @@ Burn | x1
 Corrode | x0.625
 Electrocute | x2.5
 
-> BL1 also does something similar to this. In the case of these numbers it just means that all elemental effects deal the same amount of damage over their duration.
+> BL1 also does something similar to this. In this case however, it means all elemental effects deal the same amount of damage over their duration.
 
 The second is based on the enemy's total base health (health + shields).<br>
 The exact formula is: 0.1 x (Base Health + Base Shields)<br>
