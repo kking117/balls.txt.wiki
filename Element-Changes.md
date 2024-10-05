@@ -49,7 +49,7 @@ Highest multiplier is: x2 at 40 total base health.
 Enemy | Total Base Health | Damage Multiplier
 ---|---|---
 Saturn | 81 | x2 (x3.025 without cap)
-Ultimate Badass Varkid | 51 | x3 (x2.275 without cap)
+Ultimate Badass Varkid | 51 | x2 (x2.275 without cap)
 Badass Psycho | 16 | x1.4
 Adult Bullymong | 7 | x1.175
 GUN Loader | 6 | x1.15
