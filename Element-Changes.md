@@ -42,20 +42,20 @@ Electrocute | x2.5
 > BL1 also does something similar to this. In this case however, it means all elemental effects deal the same amount of damage over their duration.
 
 The second is based on the enemy's total base health (health + shields).<br>
-The exact formula is: 0.1 x (Base Health + Base Shields)<br>
-Lowest multiplier is: x1 at 10 total base health.<br>
-Highest multiplier is: x4 at 40 total base health.
+The exact formula is: 1 + (0.025 x (Base Health + Base Shields))<br>
+Lowest multiplier is: x1.05 at 2 total base health.<br>
+Highest multiplier is: x2 at 40 total base health.
 
 Enemy | Total Base Health | Damage Multiplier
 ---|---|---
-Saturn | 81 | x4 (x8.1 without cap)
-Ultimate Badass Varkid | 50 | x4 (x5 without cap)
-Badass Psycho | 16 | x1.6
-Adult Bullymong | 7 | x1
-GUN Loader | 6 | x1
-Psycho | 2 | x1
+Saturn | 81 | x2 (x3.025 without cap)
+Ultimate Badass Varkid | 51 | x3 (x2.275 without cap)
+Badass Psycho | 16 | x1.4
+Adult Bullymong | 7 | x1.175
+GUN Loader | 6 | x1.15
+Psycho | 2 | x1.05
 
-> Enemies in BL1 seemingly take elemental effect damage based on their health, the exact formula I don't know. This has been copied to an extent so that elemental effect damage feels similar to BL1 and also scales nicely on its own.
+> Enemies in BL1 seemingly take elemental effect damage based on their health, the exact formula I don't know. This has been copied to an extent so that elemental effect damage feels closer to BL1 but still respects the balance between elemental and non-elemental damage.
 
 Lastly these two changes do not apply to damage the player takes, elemental effect is already volatile towards players.
 
