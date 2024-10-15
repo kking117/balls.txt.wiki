@@ -134,10 +134,10 @@ Increases the duration of your **Kill Skills** and the time before **Bloodlust**
 > Makes Bloodlust just a bit stronger in the situations where it's harder or more limited to activate. The decay delay was also reduced to encourage active play.
 
 ## T5 - Nervous Blood
-**Type:** Standard<br>
+**Type:** Kill Skill<br>
 
 **Description:**<br>
-Increases your **Reload Speed** for each stack of **Bloodlust**.
+**Kill Skill**<br>Increases your **Reload Speed** for each stack of **Bloodlust**.
 
 * Reload Speed: +0.3% per point per stack
 
@@ -157,3 +157,32 @@ Killing an enemy causes an **Elemental Nova** matching the element of the damage
 # Mania
 
 # Hellborn
+
+## T4 - Burn, Baby, Burn
+**Type:** Standard<br>
+
+**Description:**<br>
+Increases **Incendiary** and **Burn Damage**.<br>Effects are tripled while **burning**.
+
+* Incendiary Damage: +2% per point
+* Burn Damage: +5% per point
+
+> Hellborn only has one skill that directly boosts fire damage, which is this one. This has been moved further down the tree and buffed for those that really want to boost Krieg's fire damage.
+
+## T5 - Elemental Empathy
+**Type:** Standard<br>
+
+**Description:**<br>
+A percentage of **Elemental Status Effect Damage** done to enemies heals you.
+
+* Status Damage Healed: 2% per point
+
+> This has been nerfed because of all the buffs to elemental effect.
+
+## T6 - Raving Retribution
+**Type:** Capstone<br>
+
+**Description:**<br>
+**While you are on fire**, taking damage from enemies will spawn **homing balls of fire** that seek out the attacker and explode on impact.  Fireballs can only trigger once per second.
+
+> Unchanged
