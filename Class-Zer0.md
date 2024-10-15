@@ -1,7 +1,7 @@
 # Skill Tree Layouts
 
 **Sniping**<br>
-Tier | Left Skill | Middle Skill | Right Skill
+Tier | Left | Middle | Right
 ---|---|---|---|
 1 | Headsh0t | | Precisi0n
 2 | Killer | | Balance
@@ -11,7 +11,7 @@ Tier | Left Skill | Middle Skill | Right Skill
 6 | | Critical Ascensi0n |
 
 **Cunning**<br>
-Tier | Left Skill | Middle Skill | Right Skill
+Tier | Left | Middle | Right
 ---|---|---|---|
 1 | Fast Hands | | C0unter Strike
 2 | Grim | | Ambush
@@ -21,7 +21,7 @@ Tier | Left Skill | Middle Skill | Right Skill
 6 | | Death Bl0ss0m |
 
 **Bloodshed**<br>
-Tier | Left Skill | Middle Skill | Right Skill
+Tier | Left | Middle | Right
 ---|---|---|---|
 1 | Killing Bl0w | | Ir0n Hand
 2 | Fearless | | Be Like Water
