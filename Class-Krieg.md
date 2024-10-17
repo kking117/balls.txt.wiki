@@ -150,9 +150,9 @@ Increases the duration of your **Kill Skills** and the time before **Bloodlust**
 Killing an enemy causes an **Elemental Nova** matching the element of the damage that killed it. Nova damage is increased for each stack of **Bloodlust**.<br>Any **Overkill Damage** is also added to damage caused by an **Elemental Nova**.
 
 * Nova Damage Increase: +5% per stack
-* Elemental Novas deal 90% of their intended damage instead of 100%.
+* Nova deals Shield Nova damage instead of Grenade.
 
-> A small nerf to account for other Bloodlust changes, shouldn't impact mobbing too much but may affect nova stacking against Raid Bosses.
+> The damage type change is a fairly large nerf, but with how much more powerful the rest of the Bloodlust tree has become this shouldn't be felt except during more excessive Bloodsplosion chains.
 
 # Mania
 
