@@ -120,7 +120,7 @@ During **Buzz Axe Rampage**, damage reduction is increased for each stack of **B
 
 * Splash Damage: +0.16% per point per stack
 
-> Removed the extra conditional requirement and lowered the strength of the skill, see Blood Overdrive for brief reasoning. Since this is much more available to Krieg it had to be nerfed the hardest out of the three, Bloodsplosion benefits from this consistently now which is also why.
+> Removed the extra conditional requirement and lowered the strength of the skill, see Blood Overdrive for brief reasoning. Since this is much more available to Krieg it had to be nerfed the hardest out of the three.
 
 ## T4 - Boiling Blood
 **Type:** Standard<br>
@@ -155,6 +155,118 @@ Killing an enemy causes an **Elemental Nova** matching the element of the damage
 > The damage type change is a fairly large nerf, but with how much more powerful the rest of the Bloodlust tree has become this shouldn't be felt except during more excessive Bloodsplosion chains.
 
 # Mania
+
+## T1 - Empty the Rage
+**Type:** Standard<br>
+
+**Description:**<br>
+Increases **Melee Damage**.<br>
+Effects are tripled while your **shields or magazine is depleted**.
+
+* Melee Damage: +4% per point
+
+> Overall increase, mainly for consistency.
+
+## T1 - Feed the Meat
+**Type:** Standard<br>
+
+**Description:**<br>
+Increases **Maximum Health** and **Shield Recharge Delay**.
+
+* Max Health: +10% per point
+* Shield Recharge Delay: +0.5s per point
+
+> Unchanged
+
+## T2 - Embrace the Pain
+**Type:** Standard<br>
+
+**Description:**<br>
+Increases **Fire Rate** and **Shield Recharge Delay** while your shields are down.
+
+* Fire Rate: +7% per point
+* Shield Recharge Delay: +1s per point
+* Works during Buzz Axe Rampage
+
+> Description accurately reflects how it works and as a small bonus it's active in Buzz Axe Rampage for faster throws.
+
+## T2 - Fuel the Rampage
+**Type:** Standard<br>
+
+**Description:**<br>
+Increases **Melee Damage**, **Damage Resistance** and **Movement Speed** based on your health. The lower your health, the higher the bonus.
+
+* Melee Damage: Up to +10% per point
+* Damage Resistance: Up to +10% per point
+* Movement Speed: Up to +10% per point
+
+> Does anyone actually use this skill? Like I know some pick it during NVHM but it's just a stepping stone to Release the Beast. The only other use case is to B0re bosses. Either way this makes it actually useful later on but not essential for Melee Krieg.
+
+## T3 - Thrill of the Kill
+**Type:** Kill Skill<br>
+
+**Description:**<br>
+Increases **Movement Speed** and grants **Health Regeneration**.
+
+* Movement Speed: +6% per point
+* Health Regen: +2%/s per point
+
+> Moved it away from burst healing since it doesn't always benefit melee Krieg and his other play styles were getting way too much value from it.
+
+## T3 - Pull the Pin
+**Type:** Game Changer<br>
+
+**Description:**<br>
+You drop a free grenade when entering **Fight For Your Life**. Additionally, you deal increased **Splash Damage** while in **Fight For Your Life**.
+
+* Splash Damage: +20%
+
+> Makes Pull the Pin actually useful beyond a meta level.
+
+## T3 - Strip the Flesh
+**Type:** Standard<br>
+
+**Description:**<br>
+Increases **Explosive Damage**.<br>
+Effects are doubled while in **Fight For Your Life**.
+
+* Explosive Damage: +4% per point
+
+> A small buff, may need to be reverted in the future.
+
+## T4 - Salt the Wound
+**Type:** Standard<br>
+
+**Description:**<br>
+Taking damage from an enemy while your shield is down adds a stack of **Salt the Wound**. Each stack increases **Melee** and **Gun Damage**. Stacks begin to decay shortly after not taking damage.
+
+* Melee Damage: +1% per point per stack
+* Gun Damage: +1% per point per stack
+
+> Reduced the melee damage to match the shotgun damage and it boosts all gun damage instead. Want this to be more focused on guns than melee.
+
+## T5 - Silence the Voices
+**Type:** Standard<br>
+
+**Description:**<br>
+**Melee Damage** significantly increased.<br>
+There's a chance when performing a melee attack that you **hit yourself** instead.
+
+* Melee Damage: +50% per point
+* Self hits deal Skill damage instead of Grenade.
+
+> So that Bloodlust Krieg doesn't blow himself up for playing the game.
+
+## T6 - Release the Beast
+**Type:** Action Skill Augment/Capstone<br>
+
+**Description:**<br>
+Activating **Buzz Axe Rampage** when below 33% of your max health transforms you into a **Badass Psycho** with full health. You gain increased **Melee Damage** and **Damage Resistance** while transformed and **Buzz Axe Rampage** is instantly recharged when you revert to normal.
+
+* Melee Damage: +100% per point
+* Damage Resistance: +100% per point
+
+> Also gives an unlisted +20% Movement Speed and +10% Jump Force, but goes unlisted since it's fairly small and is mainly to make the player feel bigger than they are.
 
 # Hellborn
 
