@@ -270,6 +270,18 @@ Activating **Buzz Axe Rampage** when below 33% of your max health transforms you
 
 # Hellborn
 
+## T4 - Flame Flare
+**Type:** Standard<br>
+
+**Description:**<br>
+Increases the duration and reduces the damage taken from **Burns**. Also reduces the duration of other **Elemental Effects** received.
+
+* Burn Duration: +20% per point
+* Burn Resistance: +25% per point
+* Elemental Effect Duration: -10% per point
+
+> Focused on maintaining a burn for extended duration. The reignite effect was removed because it is bugged and has very low impact even when it worked.
+
 ## T4 - Burn, Baby, Burn
 **Type:** Standard<br>
 
