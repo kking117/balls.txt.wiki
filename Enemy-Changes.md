@@ -27,7 +27,7 @@ Notable changes include:
 # Rabids
 
 This section covers Rabid enemy changes, also includes other enemies that fit the criteria of being a Rabid but are not named as one.<br>
-The main goal is to make Rabid enemies less of an outlier in combat, I'd rather most enemies pose a threat rather than a relying on a random odd ball in the spawn pool.
+The main goal is to make Rabid enemies less of an outlier in combat, I'd rather most enemies pose a threat rather than relying on a random odd ball in the spawn pool.
 
 ## Rabid Stalker
 
