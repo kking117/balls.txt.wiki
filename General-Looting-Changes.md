@@ -96,9 +96,9 @@ Additionally, Badass, Boss and Raid Boss drop pools typically drop a few items f
 
 # Vendors
 
-Vendors can never world drop, vendors now play a critical role in supplying the player with lower quality gear that may be useful in the moment. Part of this change means that the quality of items sold by Vendors goes up as the player progresses.
+Vendors can never world drop, vendors are now tasked with supplying the player with lower quality gear that may be useful in that moment. Part of this change means that the quality of items sold by Vendors goes up as the player progresses.
 
-White items stop being sold at level 40, while Greens stop being sold at level 61. Blues and Purples will be of equal chance at level 78 and then anything further will be in Purple's favor. Item of the day is always at least 1 quality higher than the worst it can roll, this also means it can sell E-Tech if it rolls higher than Purple.
+White items stop being sold at level 31, while Greens stop being sold at level 61. Blues and Purples will be of equal chance at level 78 and then anything further will be in Purple's favor. Item of the day is always at least 1 quality higher than the worst it can roll, this also means it can sell E-Tech if it rolls higher than Purple.
 
 # Torgue Vendor
 
