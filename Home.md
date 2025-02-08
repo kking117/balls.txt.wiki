@@ -44,4 +44,4 @@ Ultimately what this mod sets out to achieve is:
 * Expanding counterplay on problematic enemies.
 * Tone down enemy damage in the late game so defensive builds can thrive beyond life steal.
 * Tone down Player strength (outside of class mods) in the late game to be more grounded and closer to BL1.
-* Make Raid Bosses easier.
+* Make Raid Bosses easier, bringing them more inline to a Post-Game Super Boss, rather than a Raid Boss.
