@@ -180,8 +180,6 @@ Tier | Left | Middle | Right
 
 * Unchanged
 
-> Doubled the effect, nothing else.
-
 ## T1 - Ir0n Hand
 **Type:** Standard<br>
 
