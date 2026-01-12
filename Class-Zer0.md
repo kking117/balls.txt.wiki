@@ -111,7 +111,7 @@ Aiming down the sights with your gun grants you increased **Critical Hit Damage*
 **Critical Hits** and **Critical Kills** with **Sniper Rifles** grants a stacking bonus to their **Critical Hit Damage**, but lowers **Max Sniper Ammo**. Stacks rapidly decay if you haven't gained any in a while.
 
 * Critical Damage: +10% per stack of Ascension
-* Sniper Ammo: -1 per stack of Ascension
+* Sniper Ammo: -1 per stack of Ascension<br>
 
 * Ascension stacks take 12 (instead of 6) seconds to start decaying.
 * Ascension stacks decay at a rate of 10 (instead of 1) per second.
