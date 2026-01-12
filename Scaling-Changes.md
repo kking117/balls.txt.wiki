@@ -17,7 +17,7 @@ New Formula: Melee Damage = 20 * (Player Stage^1.09) * (1 + (Player Stage * 0.02
 # Enemy
 
 Shields Capacity scaling now matches Health scaling.
-> Before shields on enemies would gradually fall behind health, making Shock as an element questionable useful outside of specific enemies.
+> Before shields on enemies would gradually fall behind health, making Shock less useful for its main purpose outside of a few enemies.
 
 # Level Difference
 
