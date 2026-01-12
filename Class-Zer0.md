@@ -118,7 +118,7 @@ Aiming down the sights with your gun grants you increased **Critical Hit Damage*
 * Ascension stacks take 12 (instead of 6) seconds to start decaying.
 * Ascension stacks decay at a rate of 10 (instead of 1) per second.
 
-> Critical Ascensi0n is either abused or barely used, this tries to make it less exploitable but also useful in the moment.
+> Attempts to make the skill more useful beyond exploits. There's no fun way to fix the exploits so I'd rather focus on making it useful to honest players.
 
 # Cunning
 
