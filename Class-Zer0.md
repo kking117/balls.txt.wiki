@@ -249,7 +249,7 @@ While **sprinting** you gain increased **Movement Speed**, **Damage Resistance**
 **Type:** Standard<br>
 
 **Description:**<br>
-Recovering from **Fight For Your Life** or killing an enemy with a **melee attack** restores a percentage of your **missing health** and increases the damage of your next **melee attack**.
+Recovering from **Fight For Your Life** or killing an enemy with a **melee attack** restores a percentage of your **missing health** and increases the damage of your next successful **melee attack**.
 
 * Missing Health Restored: +6% per point
 * Melee Damage: +50% per point
