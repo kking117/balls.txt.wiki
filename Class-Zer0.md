@@ -37,73 +37,84 @@ Tier | Left | Middle | Right
 
 # Sniping
 
-## T1 - Headsh0t
+## T1 - Headsh0t (Unchanged)
 **Type:** Standard<br>
 
-* Unchanged
+* Critical Damage: +4% per point
 
 ## T1 - Precisi0n
 **Type:** Standard<br>
 
-* Increases accuracy by +12% per point.
-* Reduces spread by +12% per point.
+* Min Accuracy: +12% per point
+* Spread: -12% per point
 
 > This skill hard focuses on making shots pin point when firing under optimal conditions, the large accuracy and spread improvements will be felt more on shotguns.
 
-## T2 - Killer
+## T2 - Killer (Unchanged)
 **Type:** Kill Skill<br>
 
-* Unchanged
+* Critical Damage: +10% per point
+* Reload Speed: +15% per point
 
 ## T2 - Balance
 **Type:** Standard<br>
 
-* Increases aim speed by +14% per point.
-* Reduces recoil by +10% per point.
-* Reduces max inaccuracy by +10% per point.
+* Aim Speed: +14% per point
+* Recoil: -10% per point
+* Max Accuracy: -10% per point
 
 > Zer0 never got a skill that improves aim speed, also the rest handles the recoil and max inaccuracy to complement Precisi0n.
 
-## T3 - 0ne Sh0t 0ne Kill
+## T3 - 0ne Sh0t 0ne Kill (Unchanged)
 **Type:** Standard<br>
 
-* Unchanged
+* Damage: +12% per point
 
-## T3 - Vel0city
+## T3 - Vel0city (Unchanged)
 **Type:** Standard<br>
 
-* Unchanged
+* Critical Damage: +3% per point
+* Damage: +2% per point
+* Bullet Speed: +20% per point
 
 ## T3 - B0re
 **Type:** Game Changer<br>
 
 * Old effect removed.
 * Sniper bullets ignore shields.
-* Other gun types have a 25% chance for their bullets to ignore shields.
+* Other gun types have a 25% chance to ignore shields.
 
-> While yes B0re is broken under certain circumstances it also allowed for Zer0 to easily overcome its weakness of being overwhelmed by many enemies.
-
+> While yes B0re is broken under certain circumstances it also allowed for Zer0 to overcome their weakness of being overwhelmed by many enemies.
 
 ## T4 - Kill C0nfirmed
 **Type:** Standard<br>
 
+Aiming down the sights with your gun grants you increased **Critical Hit Damage**.
+
+* Critical Damage: +8% per point.
 * No longer stacks, comes into effect instantly when aiming.
-* Increases Critical Hit Damage by +8% per point.
 
-> Conditional Critical Hit Damage effects are interesting but doesn't really work due to how the critical damage is handled in Borderlands, this reduces the overall power but makes it reasonable to use within the game's own mechanics.
+> Conditional Critical Hit Damage effects are interesting but don't really work due to how the critical damage is handled in Borderlands, this reduces the overall power but makes it reasonable to use within the game's own mechanics.
 
-## T5 - At 0ne with the Gun
+## T5 - At 0ne with the Gun (Unchanged)
 **Type:** Standard<br>
 
-* Unchanged
+* Sniper Min Accuracy: +30% per point
+* Sniper Max Accuracy: -25% per point
+* Sniper Spread: -10% per point
+* Sniper Reload Speed: +10% per point
+* Sniper Clip Size: +1 per point
 
 ## T6 - Critical Ascensi0n
 **Type:** Capstone<br>
 
-* Damage increase removed.
-* Increases Critical Hit Damage by +10% per stack of Ascension.
-* Ascension stacks hold for longer but decay faster.
-* Ascension stacks can be gained through critical kills and critical hits.
+**Critical Hits** and **Critical Kills** with **Sniper Rifles** grants a stacking bonus to their **Critical Hit Damage**, but lowers **Max Sniper Ammo**. Stacks rapidly decay if you haven't gained any in a while.
+
+* Critical Damage: +10% per stack of Ascension
+* Sniper Ammo: -1 per stack of Ascension
+
+* Ascension stacks take 12 (instead of 6) seconds to start decaying.
+* Ascension stacks decay at a rate of 10 (instead of 1) per second.
 
 > Critical Ascensi0n is either abused or barely used, this tries to make it less exploitable but also useful in the moment.
 
