@@ -118,9 +118,9 @@ During **Buzz Axe Rampage**, damage reduction is increased for each stack of **B
 **Description:**<br>
 **Kill Skill**<br>Increases **Splash Damage** for each stack of **Bloodlust**.
 
-* Splash Damage: +0.16% per point per stack
+* Splash Damage: +0.2% per point per stack
 
-> Removed the extra conditional requirement and lowered the strength of the skill, see Blood Overdrive for brief reasoning. Since this is much more available to Krieg it had to be nerfed the hardest out of the three.
+> Removed the extra conditional requirement and lowered the strength of the skill, see Blood Overdrive for brief reasoning.
 
 ## T4 - Boiling Blood
 **Type:** Standard<br>
