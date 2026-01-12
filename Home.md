@@ -40,8 +40,7 @@ Refers to a player or enemy's combined health and shield stats.
 
 Ultimately what this mod sets out to achieve is:
 * Streamlined progression to support repeated playthroughs.
-* Overhaul elemental effect to be viable and relevant against the average enemy in TVHM+.
-* Expanding counterplay on problematic enemies.
+* Rework elemental effect so that it has an impact both in combat and with build decisions.
+* Expanding counterplay against problematic enemies.
 * Tone down enemy damage in the late game so defensive builds can thrive beyond life steal.
-* Tone down Player strength (outside of class mods) in the late game to be more grounded and closer to BL1.
 * Make Raid Bosses easier, bringing them more inline to a Post-Game Super Boss, rather than a Raid Boss.
